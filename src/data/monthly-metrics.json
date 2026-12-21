@@ -1,2523 +1,484 @@
 [
   {
-    "_id": "6b2602041143fdfa4201ff36",
-    "district": "Mocimboa",
-    "date": "2013-04-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff39",
-    "district": "Mocimboa",
-    "date": "2013-07-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff43",
-    "district": "Mocimboa",
-    "date": "2014-05-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff4a",
-    "district": "Mocimboa",
-    "date": "2014-12-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff56",
-    "district": "Mocimboa",
-    "date": "2015-12-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff58",
-    "district": "Mocimboa",
-    "date": "2016-02-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff59",
-    "district": "Mocimboa",
-    "date": "2016-03-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff5f",
-    "district": "Mocimboa",
-    "date": "2016-09-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff62",
-    "district": "Mocimboa",
-    "date": "2016-12-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff63",
-    "district": "Mocimboa",
-    "date": "2017-01-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff64",
-    "district": "Mocimboa",
-    "date": "2017-02-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff65",
-    "district": "Mocimboa",
-    "date": "2017-03-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff69",
-    "district": "Mocimboa",
-    "date": "2017-07-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff71",
-    "district": "Mocimboa",
-    "date": "2018-03-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff72",
-    "district": "Mocimboa",
-    "date": "2018-04-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff79",
-    "district": "Mocimboa",
-    "date": "2018-11-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff85",
-    "district": "Mocimboa",
-    "date": "2019-11-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff89",
-    "district": "Mocimboa",
-    "date": "2020-03-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff8f",
-    "district": "Mocimboa",
-    "date": "2020-09-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff90",
-    "district": "Mocimboa",
-    "date": "2020-10-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff91",
-    "district": "Mocimboa",
-    "date": "2020-11-01T00:00:00.000Z",
-    "n": 1,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff93",
-    "district": "Mocimboa",
-    "date": "2020-11-01T00:00:00.000Z",
-    "n": 1,
-    "metric": "median_cpue",
-    "value": 3
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff98",
-    "district": "Mocimboa",
-    "date": "2021-02-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff9b",
-    "district": "Mocimboa",
-    "date": "2021-05-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffa5",
-    "district": "Mocimboa",
-    "date": "2022-03-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffa8",
-    "district": "Mocimboa",
-    "date": "2022-06-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffb4",
-    "district": "Mocimboa",
-    "date": "2023-06-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffb6",
-    "district": "Mocimboa",
-    "date": "2023-08-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffb7",
-    "district": "Mocimboa",
-    "date": "2023-09-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffba",
-    "district": "Mocimboa",
-    "date": "2023-12-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffbc",
-    "district": "Mocimboa",
-    "date": "2024-02-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffc0",
-    "district": "Mocimboa",
-    "date": "2024-06-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffc1",
-    "district": "Mocimboa",
-    "date": "2024-07-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffc3",
-    "district": "Mocimboa",
-    "date": "2024-09-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffc7",
-    "district": "Mocimboa",
-    "date": "2024-10-01T00:00:00.000Z",
-    "n": 5,
-    "metric": "median_rpue",
-    "value": 29.166666667
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffc8",
-    "district": "Mocimboa",
-    "date": "2024-10-01T00:00:00.000Z",
-    "n": 5,
-    "metric": "median_price_kg",
-    "value": 385.576974569
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffda",
-    "district": "Mocimboa",
-    "date": "2025-03-01T00:00:00.000Z",
-    "n": 1251,
-    "metric": "trip_duration"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffdd",
-    "district": "Mocimboa",
-    "date": "2025-03-01T00:00:00.000Z",
-    "n": 1251,
-    "metric": "median_price_kg",
-    "value": 98.75520511
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffe0",
-    "district": "Mocimboa",
-    "date": "2025-04-01T00:00:00.000Z",
-    "n": 1144,
-    "metric": "median_cpue",
-    "value": 0.875
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffe1",
-    "district": "Mocimboa",
-    "date": "2025-04-01T00:00:00.000Z",
-    "n": 1144,
-    "metric": "median_rpue",
-    "value": 67.063492063
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffe4",
-    "district": "Mocimboa",
-    "date": "2025-05-01T00:00:00.000Z",
-    "n": 1524,
-    "metric": "trip_duration"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffea",
-    "district": "Mocimboa",
-    "date": "2025-06-01T00:00:00.000Z",
-    "n": 1389,
-    "metric": "median_cpue",
-    "value": 1.14689954
-  },
-  {
-    "_id": "6b2602041143fdfa4201fffb",
-    "district": "Mocimboa",
-    "date": "2025-09-01T00:00:00.000Z",
-    "n": 1462,
-    "metric": "median_price_kg",
-    "value": 142.002868144
-  },
-  {
-    "_id": "6b2602041143fdfa42020004",
-    "district": "Mocimboa",
-    "date": "2025-11-01T00:00:00.000Z",
-    "n": 1616,
-    "metric": "median_rpue",
-    "value": 109.6875
-  },
-  {
-    "_id": "6b2602041143fdfa42020005",
-    "district": "Mocimboa",
-    "date": "2025-11-01T00:00:00.000Z",
-    "n": 1616,
-    "metric": "median_price_kg",
-    "value": 140
-  },
-  {
-    "_id": "6b2602041143fdfa42020017",
-    "district": "Palma",
-    "date": "2013-01-01T00:00:00.000Z",
-    "n": 5,
-    "metric": "median_rpue",
-    "value": 5.4
-  },
-  {
-    "_id": "6b2602041143fdfa4202001a",
-    "district": "Palma",
-    "date": "2013-03-01T00:00:00.000Z",
-    "n": 2,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa4202001f",
-    "district": "Palma",
-    "date": "2013-04-01T00:00:00.000Z",
-    "n": 31,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa42020030",
-    "district": "Palma",
-    "date": "2013-07-01T00:00:00.000Z",
-    "n": 193,
-    "metric": "median_cpue",
-    "value": 1.2
-  },
-  {
-    "_id": "6b2602041143fdfa42020034",
-    "district": "Palma",
-    "date": "2013-08-01T00:00:00.000Z",
-    "n": 141,
-    "metric": "trip_duration",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa42020035",
-    "district": "Palma",
-    "date": "2013-08-01T00:00:00.000Z",
-    "n": 141,
-    "metric": "median_cpue",
-    "value": 1.6
-  },
-  {
-    "_id": "6b2602041143fdfa42020038",
-    "district": "Palma",
-    "date": "2013-09-01T00:00:00.000Z",
-    "n": 182,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa42020039",
-    "district": "Palma",
-    "date": "2013-09-01T00:00:00.000Z",
-    "n": 182,
-    "metric": "trip_duration",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa42020045",
-    "district": "Palma",
-    "date": "2013-11-01T00:00:00.000Z",
-    "n": 190,
-    "metric": "median_rpue",
-    "value": 6
-  },
-  {
-    "_id": "6b2602041143fdfa4202004b",
-    "district": "Palma",
-    "date": "2013-12-01T00:00:00.000Z",
-    "n": 11,
-    "metric": "median_price_kg",
-    "value": 1.25
-  },
-  {
-    "_id": "6b2602041143fdfa4202004e",
-    "district": "Palma",
-    "date": "2014-01-01T00:00:00.000Z",
-    "n": 197,
-    "metric": "median_cpue",
-    "value": 1.6
-  },
-  {
-    "_id": "6b2602041143fdfa4202004f",
-    "district": "Palma",
-    "date": "2014-01-01T00:00:00.000Z",
-    "n": 197,
-    "metric": "median_rpue",
-    "value": 6
-  },
-  {
-    "_id": "6b2602041143fdfa42020051",
-    "district": "Palma",
-    "date": "2014-02-01T00:00:00.000Z",
-    "n": 282,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa42020052",
-    "district": "Palma",
-    "date": "2014-02-01T00:00:00.000Z",
-    "n": 282,
-    "metric": "trip_duration",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa42020055",
-    "district": "Palma",
-    "date": "2014-02-01T00:00:00.000Z",
-    "n": 282,
-    "metric": "median_price_kg",
-    "value": 6
-  },
-  {
-    "_id": "6b2602041143fdfa42020057",
-    "district": "Palma",
-    "date": "2014-03-01T00:00:00.000Z",
-    "n": 242,
-    "metric": "trip_duration",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa4202005c",
-    "district": "Palma",
-    "date": "2014-05-01T00:00:00.000Z",
-    "n": 143,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa4202005e",
-    "district": "Palma",
-    "date": "2014-05-01T00:00:00.000Z",
-    "n": 143,
-    "metric": "median_cpue",
-    "value": 1.4
-  },
-  {
-    "_id": "6b2602041143fdfa42020062",
-    "district": "Palma",
-    "date": "2014-06-01T00:00:00.000Z",
-    "n": 376,
-    "metric": "trip_duration",
-    "value": 4.984042553
-  },
-  {
-    "_id": "6b2602041143fdfa42020063",
-    "district": "Palma",
-    "date": "2014-06-01T00:00:00.000Z",
-    "n": 376,
-    "metric": "median_cpue",
-    "value": 1.6
-  },
-  {
-    "_id": "6b2602041143fdfa42020069",
-    "district": "Palma",
-    "date": "2014-07-01T00:00:00.000Z",
-    "n": 490,
-    "metric": "median_rpue",
-    "value": 7
-  },
-  {
-    "_id": "6b2602041143fdfa4202006b",
-    "district": "Palma",
-    "date": "2014-08-01T00:00:00.000Z",
-    "n": 341,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa42020070",
-    "district": "Palma",
-    "date": "2014-09-01T00:00:00.000Z",
-    "n": 350,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa42020076",
-    "district": "Palma",
-    "date": "2014-10-01T00:00:00.000Z",
-    "n": 426,
-    "metric": "trip_duration",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa4202007e",
-    "district": "Palma",
-    "date": "2014-11-01T00:00:00.000Z",
-    "n": 334,
-    "metric": "median_price_kg",
-    "value": 4.404166667
-  },
-  {
-    "_id": "6b2602041143fdfa42020082",
-    "district": "Palma",
-    "date": "2015-01-01T00:00:00.000Z",
-    "n": 259,
-    "metric": "median_cpue",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa42020083",
-    "district": "Palma",
-    "date": "2015-01-01T00:00:00.000Z",
-    "n": 259,
-    "metric": "median_rpue",
-    "value": 6.6
-  },
-  {
-    "_id": "6b2602041143fdfa42020085",
-    "district": "Palma",
-    "date": "2015-02-01T00:00:00.000Z",
-    "n": 68,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa42020089",
-    "district": "Palma",
-    "date": "2015-02-01T00:00:00.000Z",
-    "n": 68,
-    "metric": "median_price_kg",
-    "value": 6.458333333
-  },
-  {
-    "_id": "6b2602041143fdfa42020090",
-    "district": "Palma",
-    "date": "2015-04-01T00:00:00.000Z",
-    "n": 99,
-    "metric": "trip_duration",
-    "value": 4.95959596
-  },
-  {
-    "_id": "6b2602041143fdfa42020095",
-    "district": "Palma",
-    "date": "2015-05-01T00:00:00.000Z",
-    "n": 107,
-    "metric": "trip_duration",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa420200a1",
-    "district": "Palma",
-    "date": "2015-07-01T00:00:00.000Z",
-    "n": 1,
-    "metric": "median_rpue",
-    "value": 7
-  },
-  {
-    "_id": "6b2602041143fdfa420200a7",
-    "district": "Palma",
-    "date": "2015-08-01T00:00:00.000Z",
-    "n": 1,
-    "metric": "median_price_kg",
-    "value": 8.333333333
-  },
-  {
-    "_id": "6b2602041143fdfa420200a9",
-    "district": "Palma",
-    "date": "2015-10-01T00:00:00.000Z",
-    "n": 4,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa420200ab",
-    "district": "Palma",
-    "date": "2015-10-01T00:00:00.000Z",
-    "n": 4,
-    "metric": "median_cpue",
-    "value": 2.2
-  },
-  {
-    "_id": "6b2602041143fdfa420200b1",
-    "district": "Palma",
-    "date": "2015-11-01T00:00:00.000Z",
-    "n": 3,
-    "metric": "median_rpue",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa420200bb",
-    "district": "Palma",
-    "date": "2016-08-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200c1",
-    "district": "Palma",
-    "date": "2017-02-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200c2",
-    "district": "Palma",
-    "date": "2017-03-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200c9",
-    "district": "Palma",
-    "date": "2017-10-01T00:00:00.000Z",
-    "n": 2,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa420200cb",
-    "district": "Palma",
-    "date": "2017-10-01T00:00:00.000Z",
-    "n": 2,
-    "metric": "median_cpue",
-    "value": 2.1
-  },
-  {
-    "_id": "6b2602041143fdfa420200cc",
-    "district": "Palma",
-    "date": "2017-10-01T00:00:00.000Z",
-    "n": 2,
-    "metric": "median_rpue",
-    "value": 17.8
-  },
-  {
-    "_id": "6b2602041143fdfa420200e7",
-    "district": "Palma",
-    "date": "2019-12-01T00:00:00.000Z",
-    "n": 3,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa420200ef",
-    "district": "Palma",
-    "date": "2020-01-01T00:00:00.000Z",
-    "n": 169,
-    "metric": "median_rpue",
-    "value": 16
-  },
-  {
-    "_id": "6b2602041143fdfa420200f4",
-    "district": "Palma",
-    "date": "2020-02-01T00:00:00.000Z",
-    "n": 426,
-    "metric": "median_rpue",
-    "value": 14.6
-  },
-  {
-    "_id": "6b2602041143fdfa420200ff",
-    "district": "Palma",
-    "date": "2020-04-01T00:00:00.000Z",
-    "n": 13,
-    "metric": "median_price_kg",
-    "value": 39
-  },
-  {
-    "_id": "6b2602041143fdfa42020103",
-    "district": "Palma",
-    "date": "2020-07-01T00:00:00.000Z",
-    "n": 28,
-    "metric": "trip_duration",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa42020105",
-    "district": "Palma",
-    "date": "2020-07-01T00:00:00.000Z",
-    "n": 28,
-    "metric": "median_rpue",
-    "value": 9.2
-  },
-  {
-    "_id": "6b2602041143fdfa42020109",
-    "district": "Palma",
-    "date": "2020-08-01T00:00:00.000Z",
-    "n": 2,
-    "metric": "median_cpue",
-    "value": 0.8
-  },
-  {
-    "_id": "6b2602041143fdfa4202010b",
-    "district": "Palma",
-    "date": "2020-08-01T00:00:00.000Z",
-    "n": 2,
-    "metric": "median_price_kg",
-    "value": 14.625
-  },
-  {
-    "_id": "6b2602041143fdfa4202010f",
-    "district": "Palma",
-    "date": "2020-09-01T00:00:00.000Z",
-    "n": 440,
-    "metric": "median_rpue",
-    "value": 11.3
-  },
-  {
-    "_id": "6b2602041143fdfa42020114",
-    "district": "Palma",
-    "date": "2020-10-01T00:00:00.000Z",
-    "n": 933,
-    "metric": "median_rpue",
-    "value": 14.6
-  },
-  {
-    "_id": "6b2602041143fdfa42020119",
-    "district": "Palma",
-    "date": "2020-11-01T00:00:00.000Z",
-    "n": 413,
-    "metric": "median_rpue",
-    "value": 13.4
-  },
-  {
-    "_id": "6b2602041143fdfa42020123",
-    "district": "Palma",
-    "date": "2021-04-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff35",
-    "district": "Mocimboa",
-    "date": "2013-03-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff3a",
-    "district": "Mocimboa",
-    "date": "2013-08-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff3c",
-    "district": "Mocimboa",
-    "date": "2013-10-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff42",
-    "district": "Mocimboa",
-    "date": "2014-04-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff44",
-    "district": "Mocimboa",
-    "date": "2014-06-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff4d",
-    "district": "Mocimboa",
-    "date": "2015-03-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff4e",
-    "district": "Mocimboa",
-    "date": "2015-04-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff55",
-    "district": "Mocimboa",
-    "date": "2015-11-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff5a",
-    "district": "Mocimboa",
-    "date": "2016-04-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff5b",
-    "district": "Mocimboa",
-    "date": "2016-05-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff61",
-    "district": "Mocimboa",
-    "date": "2016-11-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff6b",
-    "district": "Mocimboa",
-    "date": "2017-09-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff6f",
-    "district": "Mocimboa",
-    "date": "2018-01-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff73",
-    "district": "Mocimboa",
-    "date": "2018-05-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff76",
-    "district": "Mocimboa",
-    "date": "2018-08-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff7e",
-    "district": "Mocimboa",
-    "date": "2019-04-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff83",
-    "district": "Mocimboa",
-    "date": "2019-09-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff88",
-    "district": "Mocimboa",
-    "date": "2020-02-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff8a",
-    "district": "Mocimboa",
-    "date": "2020-04-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff96",
-    "district": "Mocimboa",
-    "date": "2020-12-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff9d",
-    "district": "Mocimboa",
-    "date": "2021-07-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffa1",
-    "district": "Mocimboa",
-    "date": "2021-11-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffa2",
-    "district": "Mocimboa",
-    "date": "2021-12-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffa3",
-    "district": "Mocimboa",
-    "date": "2022-01-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffa6",
-    "district": "Mocimboa",
-    "date": "2022-04-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffa9",
-    "district": "Mocimboa",
-    "date": "2022-07-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffaf",
-    "district": "Mocimboa",
-    "date": "2023-01-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffb2",
-    "district": "Mocimboa",
-    "date": "2023-04-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffbe",
-    "district": "Mocimboa",
-    "date": "2024-04-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffbf",
-    "district": "Mocimboa",
-    "date": "2024-05-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffc2",
-    "district": "Mocimboa",
-    "date": "2024-08-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffcf",
-    "district": "Mocimboa",
-    "date": "2025-01-01T00:00:00.000Z",
-    "n": 270,
-    "metric": "n_fishers",
-    "value": 5.562962963
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffd3",
-    "district": "Mocimboa",
-    "date": "2025-01-01T00:00:00.000Z",
-    "n": 270,
-    "metric": "median_price_kg",
-    "value": 134.803034819
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffd7",
-    "district": "Mocimboa",
-    "date": "2025-02-01T00:00:00.000Z",
-    "n": 827,
-    "metric": "median_rpue",
-    "value": 95
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffdc",
-    "district": "Mocimboa",
-    "date": "2025-03-01T00:00:00.000Z",
-    "n": 1251,
-    "metric": "median_rpue",
-    "value": 80
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffe3",
-    "district": "Mocimboa",
-    "date": "2025-05-01T00:00:00.000Z",
-    "n": 1524,
-    "metric": "n_fishers",
-    "value": 5.05183727
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffe6",
-    "district": "Mocimboa",
-    "date": "2025-05-01T00:00:00.000Z",
-    "n": 1524,
-    "metric": "median_rpue",
-    "value": 83.333333333
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffe9",
-    "district": "Mocimboa",
-    "date": "2025-06-01T00:00:00.000Z",
-    "n": 1389,
-    "metric": "trip_duration"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffeb",
-    "district": "Mocimboa",
-    "date": "2025-06-01T00:00:00.000Z",
-    "n": 1389,
-    "metric": "median_rpue",
-    "value": 92.5
-  },
-  {
-    "_id": "6b2602041143fdfa4201fff4",
-    "district": "Mocimboa",
-    "date": "2025-08-01T00:00:00.000Z",
-    "n": 1741,
-    "metric": "median_cpue",
-    "value": 1.376130297
-  },
-  {
-    "_id": "6b2602041143fdfa4201fff5",
-    "district": "Mocimboa",
-    "date": "2025-08-01T00:00:00.000Z",
-    "n": 1741,
-    "metric": "median_rpue",
-    "value": 100
-  },
-  {
-    "_id": "6b2602041143fdfa4201fffa",
-    "district": "Mocimboa",
-    "date": "2025-09-01T00:00:00.000Z",
-    "n": 1462,
-    "metric": "median_rpue",
-    "value": 116.666666667
-  },
-  {
-    "_id": "6b2602041143fdfa4201fffd",
-    "district": "Mocimboa",
-    "date": "2025-10-01T00:00:00.000Z",
-    "n": 1589,
-    "metric": "trip_duration"
-  },
-  {
-    "_id": "6b2602041143fdfa42020000",
-    "district": "Mocimboa",
-    "date": "2025-10-01T00:00:00.000Z",
-    "n": 1589,
-    "metric": "median_price_kg",
-    "value": 130
-  },
-  {
-    "_id": "6b2602041143fdfa42020002",
-    "district": "Mocimboa",
-    "date": "2025-11-01T00:00:00.000Z",
-    "n": 1616,
-    "metric": "trip_duration"
-  },
-  {
-    "_id": "6b2602041143fdfa42020003",
-    "district": "Mocimboa",
-    "date": "2025-11-01T00:00:00.000Z",
-    "n": 1616,
-    "metric": "median_cpue",
-    "value": 1.6
-  },
-  {
-    "_id": "6b2602041143fdfa42020006",
-    "district": "Mocimboa",
-    "date": "2025-12-01T00:00:00.000Z",
-    "n": 1377,
-    "metric": "n_fishers",
-    "value": 4.024691358
-  },
-  {
-    "_id": "6b2602041143fdfa42020009",
-    "district": "Mocimboa",
-    "date": "2025-12-01T00:00:00.000Z",
-    "n": 1377,
-    "metric": "median_rpue",
-    "value": 120
-  },
-  {
-    "_id": "6b2602041143fdfa4202000b",
-    "district": "Mocimboa",
-    "date": "2026-01-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020014",
-    "district": "Palma",
-    "date": "2013-01-01T00:00:00.000Z",
-    "n": 5,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa42020015",
-    "district": "Palma",
-    "date": "2013-01-01T00:00:00.000Z",
-    "n": 5,
-    "metric": "trip_duration",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa42020019",
-    "district": "Palma",
-    "date": "2013-02-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4202001b",
-    "district": "Palma",
-    "date": "2013-03-01T00:00:00.000Z",
-    "n": 2,
-    "metric": "trip_duration",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa42020023",
-    "district": "Palma",
-    "date": "2013-04-01T00:00:00.000Z",
-    "n": 31,
-    "metric": "median_price_kg",
-    "value": 0.833333333
-  },
-  {
-    "_id": "6b2602041143fdfa42020025",
-    "district": "Palma",
-    "date": "2013-05-01T00:00:00.000Z",
-    "n": 109,
-    "metric": "trip_duration",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa42020028",
-    "district": "Palma",
-    "date": "2013-05-01T00:00:00.000Z",
-    "n": 109,
-    "metric": "median_price_kg",
-    "value": 2
-  },
-  {
-    "_id": "6b2602041143fdfa42020029",
-    "district": "Palma",
-    "date": "2013-06-01T00:00:00.000Z",
-    "n": 114,
-    "metric": "n_fishers",
-    "value": 1.157894737
-  },
-  {
-    "_id": "6b2602041143fdfa4202002e",
-    "district": "Palma",
-    "date": "2013-07-01T00:00:00.000Z",
-    "n": 193,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa4202002f",
-    "district": "Palma",
-    "date": "2013-07-01T00:00:00.000Z",
-    "n": 193,
-    "metric": "trip_duration",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa42020032",
-    "district": "Palma",
-    "date": "2013-07-01T00:00:00.000Z",
-    "n": 193,
-    "metric": "median_price_kg",
-    "value": 4.666666667
-  },
-  {
-    "_id": "6b2602041143fdfa42020033",
-    "district": "Palma",
-    "date": "2013-08-01T00:00:00.000Z",
-    "n": 141,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa42020037",
-    "district": "Palma",
-    "date": "2013-08-01T00:00:00.000Z",
-    "n": 141,
-    "metric": "median_price_kg",
-    "value": 3.75
-  },
-  {
-    "_id": "6b2602041143fdfa4202003b",
-    "district": "Palma",
-    "date": "2013-09-01T00:00:00.000Z",
-    "n": 182,
-    "metric": "median_rpue",
-    "value": 6.1
-  },
-  {
-    "_id": "6b2602041143fdfa4202003c",
-    "district": "Palma",
-    "date": "2013-09-01T00:00:00.000Z",
-    "n": 182,
-    "metric": "median_price_kg",
-    "value": 3.854166667
-  },
-  {
-    "_id": "6b2602041143fdfa4202003d",
-    "district": "Palma",
-    "date": "2013-10-01T00:00:00.000Z",
-    "n": 151,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa42020044",
-    "district": "Palma",
-    "date": "2013-11-01T00:00:00.000Z",
-    "n": 190,
-    "metric": "median_cpue",
-    "value": 2
-  },
-  {
-    "_id": "6b2602041143fdfa42020048",
-    "district": "Palma",
-    "date": "2013-12-01T00:00:00.000Z",
-    "n": 11,
-    "metric": "trip_duration",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa42020049",
-    "district": "Palma",
-    "date": "2013-12-01T00:00:00.000Z",
-    "n": 11,
-    "metric": "median_cpue",
-    "value": 3
-  },
-  {
-    "_id": "6b2602041143fdfa42020053",
-    "district": "Palma",
-    "date": "2014-02-01T00:00:00.000Z",
-    "n": 282,
-    "metric": "median_cpue",
-    "value": 1.2
-  },
-  {
-    "_id": "6b2602041143fdfa42020058",
-    "district": "Palma",
-    "date": "2014-03-01T00:00:00.000Z",
-    "n": 242,
-    "metric": "median_cpue",
-    "value": 1.6
-  },
-  {
-    "_id": "6b2602041143fdfa4202005d",
-    "district": "Palma",
-    "date": "2014-05-01T00:00:00.000Z",
-    "n": 143,
-    "metric": "trip_duration",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa42020064",
-    "district": "Palma",
-    "date": "2014-06-01T00:00:00.000Z",
-    "n": 376,
-    "metric": "median_rpue",
-    "value": 6
-  },
-  {
-    "_id": "6b2602041143fdfa42020065",
-    "district": "Palma",
-    "date": "2014-06-01T00:00:00.000Z",
-    "n": 376,
-    "metric": "median_price_kg",
-    "value": 3.608695652
-  },
-  {
-    "_id": "6b2602041143fdfa42020067",
-    "district": "Palma",
-    "date": "2014-07-01T00:00:00.000Z",
-    "n": 490,
-    "metric": "trip_duration",
-    "value": 4.985714286
-  },
-  {
-    "_id": "6b2602041143fdfa42020068",
-    "district": "Palma",
-    "date": "2014-07-01T00:00:00.000Z",
-    "n": 490,
-    "metric": "median_cpue",
-    "value": 1.4
-  },
-  {
-    "_id": "6b2602041143fdfa4202006d",
-    "district": "Palma",
-    "date": "2014-08-01T00:00:00.000Z",
-    "n": 341,
-    "metric": "median_cpue",
-    "value": 1.6
-  },
-  {
-    "_id": "6b2602041143fdfa42020075",
-    "district": "Palma",
-    "date": "2014-10-01T00:00:00.000Z",
-    "n": 426,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa4202007a",
-    "district": "Palma",
-    "date": "2014-11-01T00:00:00.000Z",
-    "n": 334,
-    "metric": "n_fishers",
-    "value": 1.023952096
-  },
-  {
-    "_id": "6b2602041143fdfa4202007d",
-    "district": "Palma",
-    "date": "2014-11-01T00:00:00.000Z",
-    "n": 334,
-    "metric": "median_rpue",
-    "value": 9.4
-  },
-  {
-    "_id": "6b2602041143fdfa4202007f",
-    "district": "Palma",
-    "date": "2014-12-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020080",
-    "district": "Palma",
-    "date": "2015-01-01T00:00:00.000Z",
-    "n": 259,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa42020081",
-    "district": "Palma",
-    "date": "2015-01-01T00:00:00.000Z",
-    "n": 259,
-    "metric": "trip_duration",
-    "value": 4.961389961
-  },
-  {
-    "_id": "6b2602041143fdfa42020088",
-    "district": "Palma",
-    "date": "2015-02-01T00:00:00.000Z",
-    "n": 68,
-    "metric": "median_rpue",
-    "value": 8
-  },
-  {
-    "_id": "6b2602041143fdfa4202008a",
-    "district": "Palma",
-    "date": "2015-03-01T00:00:00.000Z",
-    "n": 111,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa4202008c",
-    "district": "Palma",
-    "date": "2015-03-01T00:00:00.000Z",
-    "n": 111,
-    "metric": "median_cpue",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa4202008d",
-    "district": "Palma",
-    "date": "2015-03-01T00:00:00.000Z",
-    "n": 111,
-    "metric": "median_rpue",
-    "value": 7
-  },
-  {
-    "_id": "6b2602041143fdfa4202008e",
-    "district": "Palma",
-    "date": "2015-03-01T00:00:00.000Z",
-    "n": 111,
-    "metric": "median_price_kg",
-    "value": 7.142857143
-  },
-  {
-    "_id": "6b2602041143fdfa4202008f",
-    "district": "Palma",
-    "date": "2015-04-01T00:00:00.000Z",
-    "n": 99,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa42020094",
-    "district": "Palma",
-    "date": "2015-05-01T00:00:00.000Z",
-    "n": 107,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa4202009c",
-    "district": "Palma",
-    "date": "2015-06-01T00:00:00.000Z",
-    "n": 64,
-    "metric": "median_rpue",
-    "value": 6.5
-  },
-  {
-    "_id": "6b2602041143fdfa4202009e",
-    "district": "Palma",
-    "date": "2015-07-01T00:00:00.000Z",
-    "n": 1,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa4202009f",
-    "district": "Palma",
-    "date": "2015-07-01T00:00:00.000Z",
-    "n": 1,
-    "metric": "trip_duration",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa420200a2",
-    "district": "Palma",
-    "date": "2015-07-01T00:00:00.000Z",
-    "n": 1,
-    "metric": "median_price_kg",
-    "value": 4.375
-  },
-  {
-    "_id": "6b2602041143fdfa420200a5",
-    "district": "Palma",
-    "date": "2015-08-01T00:00:00.000Z",
-    "n": 1,
-    "metric": "median_cpue",
-    "value": 1.2
-  },
-  {
-    "_id": "6b2602041143fdfa420200ae",
-    "district": "Palma",
-    "date": "2015-11-01T00:00:00.000Z",
-    "n": 3,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa420200af",
-    "district": "Palma",
-    "date": "2015-11-01T00:00:00.000Z",
-    "n": 3,
-    "metric": "trip_duration",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa420200b6",
-    "district": "Palma",
-    "date": "2016-03-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200c3",
-    "district": "Palma",
-    "date": "2017-04-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200c4",
-    "district": "Palma",
-    "date": "2017-05-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200cd",
-    "district": "Palma",
-    "date": "2017-10-01T00:00:00.000Z",
-    "n": 2,
-    "metric": "median_price_kg",
-    "value": 11.464285714
-  },
-  {
-    "_id": "6b2602041143fdfa420200d0",
-    "district": "Palma",
-    "date": "2018-01-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200d3",
-    "district": "Palma",
-    "date": "2018-04-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200d4",
-    "district": "Palma",
-    "date": "2018-05-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200d8",
-    "district": "Palma",
-    "date": "2018-09-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200d9",
-    "district": "Palma",
-    "date": "2018-10-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200df",
-    "district": "Palma",
-    "date": "2019-04-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200e2",
-    "district": "Palma",
-    "date": "2019-07-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200e6",
-    "district": "Palma",
-    "date": "2019-11-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200ea",
-    "district": "Palma",
-    "date": "2019-12-01T00:00:00.000Z",
-    "n": 3,
-    "metric": "median_rpue",
-    "value": 26.6
-  },
-  {
-    "_id": "6b2602041143fdfa420200ed",
-    "district": "Palma",
-    "date": "2020-01-01T00:00:00.000Z",
-    "n": 169,
-    "metric": "trip_duration",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa420200f2",
-    "district": "Palma",
-    "date": "2020-02-01T00:00:00.000Z",
-    "n": 426,
-    "metric": "trip_duration",
-    "value": 5.058685446
-  },
-  {
-    "_id": "6b2602041143fdfa420200f3",
-    "district": "Palma",
-    "date": "2020-02-01T00:00:00.000Z",
-    "n": 426,
-    "metric": "median_cpue",
-    "value": 2.1
-  },
-  {
-    "_id": "6b2602041143fdfa420200f5",
-    "district": "Palma",
-    "date": "2020-02-01T00:00:00.000Z",
-    "n": 426,
-    "metric": "median_price_kg",
-    "value": 5.566666667
-  },
-  {
-    "_id": "6b2602041143fdfa420200f6",
-    "district": "Palma",
-    "date": "2020-03-01T00:00:00.000Z",
-    "n": 401,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa420200f8",
-    "district": "Palma",
-    "date": "2020-03-01T00:00:00.000Z",
-    "n": 401,
-    "metric": "median_cpue",
-    "value": 1.2
-  },
-  {
-    "_id": "6b2602041143fdfa420200fa",
-    "district": "Palma",
-    "date": "2020-03-01T00:00:00.000Z",
-    "n": 401,
-    "metric": "median_price_kg",
-    "value": 9
-  },
-  {
-    "_id": "6b2602041143fdfa420200fd",
-    "district": "Palma",
-    "date": "2020-04-01T00:00:00.000Z",
-    "n": 13,
-    "metric": "median_cpue",
-    "value": 0.4
-  },
-  {
-    "_id": "6b2602041143fdfa42020100",
-    "district": "Palma",
-    "date": "2020-05-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020106",
-    "district": "Palma",
-    "date": "2020-07-01T00:00:00.000Z",
-    "n": 28,
-    "metric": "median_price_kg",
-    "value": 16
-  },
-  {
-    "_id": "6b2602041143fdfa4202010c",
-    "district": "Palma",
-    "date": "2020-09-01T00:00:00.000Z",
-    "n": 440,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa42020111",
-    "district": "Palma",
-    "date": "2020-10-01T00:00:00.000Z",
-    "n": 933,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa42020113",
-    "district": "Palma",
-    "date": "2020-10-01T00:00:00.000Z",
-    "n": 933,
-    "metric": "median_cpue",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa42020118",
-    "district": "Palma",
-    "date": "2020-11-01T00:00:00.000Z",
-    "n": 413,
-    "metric": "median_cpue",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa4202011a",
-    "district": "Palma",
-    "date": "2020-11-01T00:00:00.000Z",
-    "n": 413,
-    "metric": "median_price_kg",
-    "value": 11.25
-  },
-  {
-    "_id": "6b2602041143fdfa42020121",
-    "district": "Palma",
-    "date": "2021-02-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020126",
-    "district": "Palma",
-    "date": "2021-07-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff38",
-    "district": "Mocimboa",
-    "date": "2013-06-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff3e",
-    "district": "Mocimboa",
-    "date": "2013-12-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff45",
-    "district": "Mocimboa",
-    "date": "2014-07-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff46",
-    "district": "Mocimboa",
-    "date": "2014-08-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff47",
-    "district": "Mocimboa",
-    "date": "2014-09-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff48",
-    "district": "Mocimboa",
-    "date": "2014-10-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff49",
-    "district": "Mocimboa",
-    "date": "2014-11-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff4c",
-    "district": "Mocimboa",
-    "date": "2015-02-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff51",
-    "district": "Mocimboa",
-    "date": "2015-07-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff52",
-    "district": "Mocimboa",
-    "date": "2015-08-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff53",
-    "district": "Mocimboa",
-    "date": "2015-09-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff57",
-    "district": "Mocimboa",
-    "date": "2016-01-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff5c",
-    "district": "Mocimboa",
-    "date": "2016-06-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff67",
-    "district": "Mocimboa",
-    "date": "2017-05-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff6a",
-    "district": "Mocimboa",
-    "date": "2017-08-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff6e",
-    "district": "Mocimboa",
-    "date": "2017-12-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff70",
-    "district": "Mocimboa",
-    "date": "2018-02-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff74",
-    "district": "Mocimboa",
-    "date": "2018-06-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff77",
-    "district": "Mocimboa",
-    "date": "2018-09-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff7b",
-    "district": "Mocimboa",
-    "date": "2019-01-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff7c",
-    "district": "Mocimboa",
-    "date": "2019-02-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff80",
-    "district": "Mocimboa",
-    "date": "2019-06-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff81",
-    "district": "Mocimboa",
-    "date": "2019-07-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff87",
-    "district": "Mocimboa",
-    "date": "2020-01-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff8b",
-    "district": "Mocimboa",
-    "date": "2020-05-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff8d",
-    "district": "Mocimboa",
-    "date": "2020-07-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff8e",
-    "district": "Mocimboa",
-    "date": "2020-08-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff94",
-    "district": "Mocimboa",
-    "date": "2020-11-01T00:00:00.000Z",
-    "n": 1,
-    "metric": "median_rpue",
-    "value": 10
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff95",
-    "district": "Mocimboa",
-    "date": "2020-11-01T00:00:00.000Z",
-    "n": 1,
-    "metric": "median_price_kg",
-    "value": 3.333333333
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff97",
-    "district": "Mocimboa",
-    "date": "2021-01-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff9a",
-    "district": "Mocimboa",
-    "date": "2021-04-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffa0",
-    "district": "Mocimboa",
-    "date": "2021-10-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffa7",
-    "district": "Mocimboa",
-    "date": "2022-05-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffac",
-    "district": "Mocimboa",
-    "date": "2022-10-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffb0",
-    "district": "Mocimboa",
-    "date": "2023-02-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffb1",
-    "district": "Mocimboa",
-    "date": "2023-03-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffb9",
-    "district": "Mocimboa",
-    "date": "2023-11-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffbb",
-    "district": "Mocimboa",
-    "date": "2024-01-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffbd",
-    "district": "Mocimboa",
-    "date": "2024-03-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffc5",
-    "district": "Mocimboa",
-    "date": "2024-10-01T00:00:00.000Z",
-    "n": 5,
-    "metric": "trip_duration",
-    "value": 8
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffc6",
-    "district": "Mocimboa",
-    "date": "2024-10-01T00:00:00.000Z",
-    "n": 5,
-    "metric": "median_cpue",
-    "value": 0.075644213
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffc9",
-    "district": "Mocimboa",
-    "date": "2024-11-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffcb",
-    "district": "Mocimboa",
-    "date": "2024-12-01T00:00:00.000Z",
-    "n": 238,
-    "metric": "trip_duration"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffcd",
-    "district": "Mocimboa",
-    "date": "2024-12-01T00:00:00.000Z",
-    "n": 238,
-    "metric": "median_rpue",
-    "value": 49.691358025
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffce",
-    "district": "Mocimboa",
-    "date": "2024-12-01T00:00:00.000Z",
-    "n": 238,
-    "metric": "median_price_kg",
-    "value": 209.248927313
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffd1",
-    "district": "Mocimboa",
-    "date": "2025-01-01T00:00:00.000Z",
-    "n": 270,
-    "metric": "median_cpue",
-    "value": 0.496388404
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffd5",
-    "district": "Mocimboa",
-    "date": "2025-02-01T00:00:00.000Z",
-    "n": 827,
-    "metric": "trip_duration"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffd6",
-    "district": "Mocimboa",
-    "date": "2025-02-01T00:00:00.000Z",
-    "n": 827,
-    "metric": "median_cpue",
-    "value": 1.067727644
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffdf",
-    "district": "Mocimboa",
-    "date": "2025-04-01T00:00:00.000Z",
-    "n": 1144,
-    "metric": "trip_duration"
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffe2",
-    "district": "Mocimboa",
-    "date": "2025-04-01T00:00:00.000Z",
-    "n": 1144,
-    "metric": "median_price_kg",
-    "value": 100
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffe5",
-    "district": "Mocimboa",
-    "date": "2025-05-01T00:00:00.000Z",
-    "n": 1524,
-    "metric": "median_cpue",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffe7",
-    "district": "Mocimboa",
-    "date": "2025-05-01T00:00:00.000Z",
-    "n": 1524,
-    "metric": "median_price_kg",
-    "value": 100.571428571
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffec",
-    "district": "Mocimboa",
-    "date": "2025-06-01T00:00:00.000Z",
-    "n": 1389,
-    "metric": "median_price_kg",
-    "value": 116.666666667
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffed",
-    "district": "Mocimboa",
-    "date": "2025-07-01T00:00:00.000Z",
-    "n": 1539,
-    "metric": "n_fishers",
-    "value": 4.37037037
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffee",
-    "district": "Mocimboa",
-    "date": "2025-07-01T00:00:00.000Z",
-    "n": 1539,
-    "metric": "trip_duration"
-  },
-  {
-    "_id": "6b2602041143fdfa4201fff1",
-    "district": "Mocimboa",
-    "date": "2025-07-01T00:00:00.000Z",
-    "n": 1539,
-    "metric": "median_price_kg",
-    "value": 123.333333333
-  },
-  {
-    "_id": "6b2602041143fdfa4201fff2",
-    "district": "Mocimboa",
-    "date": "2025-08-01T00:00:00.000Z",
-    "n": 1741,
-    "metric": "n_fishers",
-    "value": 4.020677771
-  },
-  {
-    "_id": "6b2602041143fdfa4201fffc",
-    "district": "Mocimboa",
-    "date": "2025-10-01T00:00:00.000Z",
-    "n": 1589,
-    "metric": "n_fishers",
-    "value": 4.13971051
-  },
-  {
-    "_id": "6b2602041143fdfa4201ffff",
-    "district": "Mocimboa",
-    "date": "2025-10-01T00:00:00.000Z",
-    "n": 1589,
-    "metric": "median_rpue",
-    "value": 109.375
-  },
-  {
-    "_id": "6b2602041143fdfa42020008",
-    "district": "Mocimboa",
-    "date": "2025-12-01T00:00:00.000Z",
-    "n": 1377,
-    "metric": "median_cpue",
-    "value": 1.666666667
-  },
-  {
-    "_id": "6b2602041143fdfa4202000d",
-    "district": "Mocimboa",
-    "date": "2026-03-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4202000f",
-    "district": "Mocimboa",
-    "date": "2026-05-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020010",
-    "district": "Mocimboa",
-    "date": "2026-06-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020011",
-    "district": "Mocimboa",
-    "date": "2026-07-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020016",
-    "district": "Palma",
-    "date": "2013-01-01T00:00:00.000Z",
-    "n": 5,
-    "metric": "median_cpue",
-    "value": 4
-  },
-  {
-    "_id": "6b2602041143fdfa42020020",
-    "district": "Palma",
-    "date": "2013-04-01T00:00:00.000Z",
-    "n": 31,
-    "metric": "trip_duration",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa42020021",
-    "district": "Palma",
-    "date": "2013-04-01T00:00:00.000Z",
-    "n": 31,
-    "metric": "median_cpue",
-    "value": 1.8
-  },
-  {
-    "_id": "6b2602041143fdfa42020022",
-    "district": "Palma",
-    "date": "2013-04-01T00:00:00.000Z",
-    "n": 31,
-    "metric": "median_rpue",
-    "value": 1.6
-  },
-  {
-    "_id": "6b2602041143fdfa42020027",
-    "district": "Palma",
-    "date": "2013-05-01T00:00:00.000Z",
-    "n": 109,
-    "metric": "median_rpue",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa4202002c",
-    "district": "Palma",
-    "date": "2013-06-01T00:00:00.000Z",
-    "n": 114,
-    "metric": "median_rpue",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa4202002d",
-    "district": "Palma",
-    "date": "2013-06-01T00:00:00.000Z",
-    "n": 114,
-    "metric": "median_price_kg",
-    "value": 3.333333333
-  },
-  {
-    "_id": "6b2602041143fdfa42020036",
-    "district": "Palma",
-    "date": "2013-08-01T00:00:00.000Z",
-    "n": 141,
-    "metric": "median_rpue",
-    "value": 6
-  },
-  {
-    "_id": "6b2602041143fdfa4202003a",
-    "district": "Palma",
-    "date": "2013-09-01T00:00:00.000Z",
-    "n": 182,
-    "metric": "median_cpue",
-    "value": 2
-  },
-  {
-    "_id": "6b2602041143fdfa4202003e",
-    "district": "Palma",
-    "date": "2013-10-01T00:00:00.000Z",
-    "n": 151,
-    "metric": "trip_duration",
-    "value": 4.973509934
-  },
-  {
-    "_id": "6b2602041143fdfa4202003f",
-    "district": "Palma",
-    "date": "2013-10-01T00:00:00.000Z",
-    "n": 151,
-    "metric": "median_cpue",
-    "value": 2
-  },
-  {
-    "_id": "6b2602041143fdfa42020041",
-    "district": "Palma",
-    "date": "2013-10-01T00:00:00.000Z",
-    "n": 151,
-    "metric": "median_price_kg",
-    "value": 3.75
-  },
-  {
-    "_id": "6b2602041143fdfa42020046",
-    "district": "Palma",
-    "date": "2013-11-01T00:00:00.000Z",
-    "n": 190,
-    "metric": "median_price_kg",
-    "value": 2.5
-  },
-  {
-    "_id": "6b2602041143fdfa4202004a",
-    "district": "Palma",
-    "date": "2013-12-01T00:00:00.000Z",
-    "n": 11,
-    "metric": "median_rpue",
-    "value": 7
-  },
-  {
-    "_id": "6b2602041143fdfa4202004d",
-    "district": "Palma",
-    "date": "2014-01-01T00:00:00.000Z",
-    "n": 197,
-    "metric": "trip_duration",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa42020050",
-    "district": "Palma",
-    "date": "2014-01-01T00:00:00.000Z",
-    "n": 197,
-    "metric": "median_price_kg",
-    "value": 3
-  },
-  {
-    "_id": "6b2602041143fdfa42020056",
-    "district": "Palma",
-    "date": "2014-03-01T00:00:00.000Z",
-    "n": 242,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa42020059",
-    "district": "Palma",
-    "date": "2014-03-01T00:00:00.000Z",
-    "n": 242,
-    "metric": "median_rpue",
-    "value": 6
-  },
-  {
-    "_id": "6b2602041143fdfa4202005a",
-    "district": "Palma",
-    "date": "2014-03-01T00:00:00.000Z",
-    "n": 242,
-    "metric": "median_price_kg",
-    "value": 4
-  },
-  {
-    "_id": "6b2602041143fdfa42020060",
-    "district": "Palma",
-    "date": "2014-05-01T00:00:00.000Z",
-    "n": 143,
-    "metric": "median_price_kg",
-    "value": 4.4
-  },
-  {
-    "_id": "6b2602041143fdfa42020066",
-    "district": "Palma",
-    "date": "2014-07-01T00:00:00.000Z",
-    "n": 490,
-    "metric": "n_fishers",
-    "value": 1.03877551
-  },
-  {
-    "_id": "6b2602041143fdfa4202006c",
-    "district": "Palma",
-    "date": "2014-08-01T00:00:00.000Z",
-    "n": 341,
-    "metric": "trip_duration",
-    "value": 5.035190616
-  },
-  {
-    "_id": "6b2602041143fdfa4202006e",
-    "district": "Palma",
-    "date": "2014-08-01T00:00:00.000Z",
-    "n": 341,
-    "metric": "median_rpue",
-    "value": 7.2
-  },
-  {
-    "_id": "6b2602041143fdfa42020071",
-    "district": "Palma",
-    "date": "2014-09-01T00:00:00.000Z",
-    "n": 350,
-    "metric": "trip_duration",
-    "value": 4.988571429
-  },
-  {
-    "_id": "6b2602041143fdfa42020074",
-    "district": "Palma",
-    "date": "2014-09-01T00:00:00.000Z",
-    "n": 350,
-    "metric": "median_price_kg",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa42020077",
-    "district": "Palma",
-    "date": "2014-10-01T00:00:00.000Z",
-    "n": 426,
-    "metric": "median_cpue",
-    "value": 2
-  },
-  {
-    "_id": "6b2602041143fdfa42020078",
-    "district": "Palma",
-    "date": "2014-10-01T00:00:00.000Z",
-    "n": 426,
-    "metric": "median_rpue",
-    "value": 7
-  },
-  {
-    "_id": "6b2602041143fdfa42020079",
-    "district": "Palma",
-    "date": "2014-10-01T00:00:00.000Z",
-    "n": 426,
-    "metric": "median_price_kg",
-    "value": 3.8125
-  },
-  {
-    "_id": "6b2602041143fdfa4202007b",
-    "district": "Palma",
-    "date": "2014-11-01T00:00:00.000Z",
-    "n": 334,
-    "metric": "trip_duration",
-    "value": 4.991017964
-  },
-  {
-    "_id": "6b2602041143fdfa42020086",
-    "district": "Palma",
-    "date": "2015-02-01T00:00:00.000Z",
-    "n": 68,
-    "metric": "trip_duration",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa42020087",
-    "district": "Palma",
-    "date": "2015-02-01T00:00:00.000Z",
-    "n": 68,
-    "metric": "median_cpue",
-    "value": 1.2
-  },
-  {
-    "_id": "6b2602041143fdfa4202008b",
-    "district": "Palma",
-    "date": "2015-03-01T00:00:00.000Z",
-    "n": 111,
-    "metric": "trip_duration",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa42020092",
-    "district": "Palma",
-    "date": "2015-04-01T00:00:00.000Z",
-    "n": 99,
-    "metric": "median_rpue",
-    "value": 7
-  },
-  {
-    "_id": "6b2602041143fdfa42020096",
-    "district": "Palma",
-    "date": "2015-05-01T00:00:00.000Z",
-    "n": 107,
-    "metric": "median_cpue",
-    "value": 1.4
-  },
-  {
-    "_id": "6b2602041143fdfa42020097",
-    "district": "Palma",
-    "date": "2015-05-01T00:00:00.000Z",
-    "n": 107,
-    "metric": "median_rpue",
-    "value": 6
-  },
-  {
-    "_id": "6b2602041143fdfa42020098",
-    "district": "Palma",
-    "date": "2015-05-01T00:00:00.000Z",
-    "n": 107,
-    "metric": "median_price_kg",
-    "value": 6
-  },
-  {
-    "_id": "6b2602041143fdfa4202009b",
-    "district": "Palma",
-    "date": "2015-06-01T00:00:00.000Z",
-    "n": 64,
-    "metric": "median_cpue",
-    "value": 1.2
-  },
-  {
-    "_id": "6b2602041143fdfa420200a3",
-    "district": "Palma",
-    "date": "2015-08-01T00:00:00.000Z",
-    "n": 1,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa420200a4",
-    "district": "Palma",
-    "date": "2015-08-01T00:00:00.000Z",
-    "n": 1,
-    "metric": "trip_duration",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa420200a6",
-    "district": "Palma",
-    "date": "2015-08-01T00:00:00.000Z",
-    "n": 1,
-    "metric": "median_rpue",
-    "value": 10
-  },
-  {
-    "_id": "6b2602041143fdfa420200b2",
-    "district": "Palma",
-    "date": "2015-11-01T00:00:00.000Z",
-    "n": 3,
-    "metric": "median_price_kg",
-    "value": 6.25
-  },
-  {
-    "_id": "6b2602041143fdfa420200b4",
-    "district": "Palma",
-    "date": "2016-01-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200b5",
-    "district": "Palma",
-    "date": "2016-02-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200b7",
-    "district": "Palma",
-    "date": "2016-04-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200b8",
-    "district": "Palma",
-    "date": "2016-05-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200b9",
-    "district": "Palma",
-    "date": "2016-06-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200ba",
-    "district": "Palma",
-    "date": "2016-07-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200bd",
-    "district": "Palma",
-    "date": "2016-10-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200bf",
-    "district": "Palma",
-    "date": "2016-12-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200c0",
-    "district": "Palma",
-    "date": "2017-01-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200c5",
-    "district": "Palma",
-    "date": "2017-06-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200ce",
-    "district": "Palma",
-    "date": "2017-11-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200cf",
-    "district": "Palma",
-    "date": "2017-12-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200d1",
-    "district": "Palma",
-    "date": "2018-02-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200d5",
-    "district": "Palma",
-    "date": "2018-06-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200d6",
-    "district": "Palma",
-    "date": "2018-07-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200d7",
-    "district": "Palma",
-    "date": "2018-08-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200dc",
-    "district": "Palma",
-    "date": "2019-01-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200e1",
-    "district": "Palma",
-    "date": "2019-06-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200e3",
-    "district": "Palma",
-    "date": "2019-08-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200e4",
-    "district": "Palma",
-    "date": "2019-09-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420200eb",
-    "district": "Palma",
-    "date": "2019-12-01T00:00:00.000Z",
-    "n": 3,
-    "metric": "median_price_kg",
-    "value": 4.433333333
-  },
-  {
-    "_id": "6b2602041143fdfa420200ee",
-    "district": "Palma",
-    "date": "2020-01-01T00:00:00.000Z",
-    "n": 169,
-    "metric": "median_cpue",
-    "value": 2
-  },
-  {
-    "_id": "6b2602041143fdfa420200f1",
-    "district": "Palma",
-    "date": "2020-02-01T00:00:00.000Z",
-    "n": 426,
-    "metric": "n_fishers",
-    "value": 1.004694836
-  },
-  {
-    "_id": "6b2602041143fdfa4201ff33",
+    "_id": "6b28a65b2c22ec01b1053e13",
     "district": "Mocimboa",
     "date": "2013-01-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff34",
+    "_id": "6b28a65b2c22ec01b1053e14",
     "district": "Mocimboa",
     "date": "2013-02-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff37",
+    "_id": "6b28a65b2c22ec01b1053e15",
+    "district": "Mocimboa",
+    "date": "2013-03-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e16",
+    "district": "Mocimboa",
+    "date": "2013-04-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e17",
     "district": "Mocimboa",
     "date": "2013-05-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff3b",
+    "_id": "6b28a65b2c22ec01b1053e18",
+    "district": "Mocimboa",
+    "date": "2013-06-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e19",
+    "district": "Mocimboa",
+    "date": "2013-07-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e1a",
+    "district": "Mocimboa",
+    "date": "2013-08-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e1b",
     "district": "Mocimboa",
     "date": "2013-09-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff3d",
+    "_id": "6b28a65b2c22ec01b1053e1c",
+    "district": "Mocimboa",
+    "date": "2013-10-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e1d",
     "district": "Mocimboa",
     "date": "2013-11-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff3f",
+    "_id": "6b28a65b2c22ec01b1053e1e",
+    "district": "Mocimboa",
+    "date": "2013-12-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e1f",
     "district": "Mocimboa",
     "date": "2014-01-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff40",
+    "_id": "6b28a65b2c22ec01b1053e20",
     "district": "Mocimboa",
     "date": "2014-02-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff41",
+    "_id": "6b28a65b2c22ec01b1053e21",
     "district": "Mocimboa",
     "date": "2014-03-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff4b",
+    "_id": "6b28a65b2c22ec01b1053e22",
+    "district": "Mocimboa",
+    "date": "2014-04-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e23",
+    "district": "Mocimboa",
+    "date": "2014-05-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e24",
+    "district": "Mocimboa",
+    "date": "2014-06-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e25",
+    "district": "Mocimboa",
+    "date": "2014-07-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e26",
+    "district": "Mocimboa",
+    "date": "2014-08-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e27",
+    "district": "Mocimboa",
+    "date": "2014-09-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e28",
+    "district": "Mocimboa",
+    "date": "2014-10-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e29",
+    "district": "Mocimboa",
+    "date": "2014-11-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e2a",
+    "district": "Mocimboa",
+    "date": "2014-12-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e2b",
     "district": "Mocimboa",
     "date": "2015-01-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff4f",
+    "_id": "6b28a65b2c22ec01b1053e2c",
+    "district": "Mocimboa",
+    "date": "2015-02-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e2d",
+    "district": "Mocimboa",
+    "date": "2015-03-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e2e",
+    "district": "Mocimboa",
+    "date": "2015-04-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e2f",
     "district": "Mocimboa",
     "date": "2015-05-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff50",
+    "_id": "6b28a65b2c22ec01b1053e30",
     "district": "Mocimboa",
     "date": "2015-06-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff54",
+    "_id": "6b28a65b2c22ec01b1053e31",
+    "district": "Mocimboa",
+    "date": "2015-07-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e32",
+    "district": "Mocimboa",
+    "date": "2015-08-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e33",
+    "district": "Mocimboa",
+    "date": "2015-09-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e34",
     "district": "Mocimboa",
     "date": "2015-10-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff5d",
+    "_id": "6b28a65b2c22ec01b1053e35",
+    "district": "Mocimboa",
+    "date": "2015-11-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e36",
+    "district": "Mocimboa",
+    "date": "2015-12-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e37",
+    "district": "Mocimboa",
+    "date": "2016-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e38",
+    "district": "Mocimboa",
+    "date": "2016-02-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e39",
+    "district": "Mocimboa",
+    "date": "2016-03-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e3a",
+    "district": "Mocimboa",
+    "date": "2016-04-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e3b",
+    "district": "Mocimboa",
+    "date": "2016-05-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e3c",
+    "district": "Mocimboa",
+    "date": "2016-06-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e3d",
     "district": "Mocimboa",
     "date": "2016-07-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff5e",
+    "_id": "6b28a65b2c22ec01b1053e3e",
     "district": "Mocimboa",
     "date": "2016-08-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff60",
+    "_id": "6b28a65b2c22ec01b1053e3f",
+    "district": "Mocimboa",
+    "date": "2016-09-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e40",
     "district": "Mocimboa",
     "date": "2016-10-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff66",
+    "_id": "6b28a65b2c22ec01b1053e41",
+    "district": "Mocimboa",
+    "date": "2016-11-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e42",
+    "district": "Mocimboa",
+    "date": "2016-12-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e43",
+    "district": "Mocimboa",
+    "date": "2017-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e44",
+    "district": "Mocimboa",
+    "date": "2017-02-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e45",
+    "district": "Mocimboa",
+    "date": "2017-03-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e46",
     "district": "Mocimboa",
     "date": "2017-04-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff68",
+    "_id": "6b28a65b2c22ec01b1053e47",
+    "district": "Mocimboa",
+    "date": "2017-05-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e48",
     "district": "Mocimboa",
     "date": "2017-06-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff6c",
+    "_id": "6b28a65b2c22ec01b1053e49",
+    "district": "Mocimboa",
+    "date": "2017-07-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e4a",
+    "district": "Mocimboa",
+    "date": "2017-08-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e4b",
+    "district": "Mocimboa",
+    "date": "2017-09-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e4c",
     "district": "Mocimboa",
     "date": "2017-10-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff6d",
+    "_id": "6b28a65b2c22ec01b1053e4d",
     "district": "Mocimboa",
     "date": "2017-11-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff75",
+    "_id": "6b28a65b2c22ec01b1053e4e",
+    "district": "Mocimboa",
+    "date": "2017-12-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e4f",
+    "district": "Mocimboa",
+    "date": "2018-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e50",
+    "district": "Mocimboa",
+    "date": "2018-02-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e51",
+    "district": "Mocimboa",
+    "date": "2018-03-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e52",
+    "district": "Mocimboa",
+    "date": "2018-04-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e53",
+    "district": "Mocimboa",
+    "date": "2018-05-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e54",
+    "district": "Mocimboa",
+    "date": "2018-06-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e55",
     "district": "Mocimboa",
     "date": "2018-07-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff78",
+    "_id": "6b28a65b2c22ec01b1053e56",
+    "district": "Mocimboa",
+    "date": "2018-08-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e57",
+    "district": "Mocimboa",
+    "date": "2018-09-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e58",
     "district": "Mocimboa",
     "date": "2018-10-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff7a",
+    "_id": "6b28a65b2c22ec01b1053e59",
+    "district": "Mocimboa",
+    "date": "2018-11-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e5a",
     "district": "Mocimboa",
     "date": "2018-12-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff7d",
+    "_id": "6b28a65b2c22ec01b1053e5b",
+    "district": "Mocimboa",
+    "date": "2019-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e5c",
+    "district": "Mocimboa",
+    "date": "2019-02-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e5d",
     "district": "Mocimboa",
     "date": "2019-03-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff7f",
+    "_id": "6b28a65b2c22ec01b1053e5e",
+    "district": "Mocimboa",
+    "date": "2019-04-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e5f",
     "district": "Mocimboa",
     "date": "2019-05-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff82",
+    "_id": "6b28a65b2c22ec01b1053e60",
+    "district": "Mocimboa",
+    "date": "2019-06-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e61",
+    "district": "Mocimboa",
+    "date": "2019-07-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e62",
     "district": "Mocimboa",
     "date": "2019-08-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff84",
+    "_id": "6b28a65b2c22ec01b1053e63",
+    "district": "Mocimboa",
+    "date": "2019-09-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e64",
     "district": "Mocimboa",
     "date": "2019-10-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff86",
+    "_id": "6b28a65b2c22ec01b1053e65",
+    "district": "Mocimboa",
+    "date": "2019-11-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e66",
     "district": "Mocimboa",
     "date": "2019-12-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff8c",
+    "_id": "6b28a65b2c22ec01b1053e67",
+    "district": "Mocimboa",
+    "date": "2020-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e68",
+    "district": "Mocimboa",
+    "date": "2020-02-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e69",
+    "district": "Mocimboa",
+    "date": "2020-03-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e6a",
+    "district": "Mocimboa",
+    "date": "2020-04-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e6b",
+    "district": "Mocimboa",
+    "date": "2020-05-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e6c",
     "district": "Mocimboa",
     "date": "2020-06-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff92",
+    "_id": "6b28a65b2c22ec01b1053e6d",
+    "district": "Mocimboa",
+    "date": "2020-07-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e6e",
+    "district": "Mocimboa",
+    "date": "2020-08-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e6f",
+    "district": "Mocimboa",
+    "date": "2020-09-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e70",
+    "district": "Mocimboa",
+    "date": "2020-10-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e71",
+    "district": "Mocimboa",
+    "date": "2020-11-01T00:00:00.000Z",
+    "n": 1,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e72",
     "district": "Mocimboa",
     "date": "2020-11-01T00:00:00.000Z",
     "n": 1,
@@ -2525,67 +486,261 @@
     "value": 5
   },
   {
-    "_id": "6b2602041143fdfa4201ff99",
+    "_id": "6b28a65b2c22ec01b1053e73",
+    "district": "Mocimboa",
+    "date": "2020-11-01T00:00:00.000Z",
+    "n": 1,
+    "metric": "median_cpue",
+    "value": 3
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e74",
+    "district": "Mocimboa",
+    "date": "2020-11-01T00:00:00.000Z",
+    "n": 1,
+    "metric": "median_rpue",
+    "value": 10
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e75",
+    "district": "Mocimboa",
+    "date": "2020-11-01T00:00:00.000Z",
+    "n": 1,
+    "metric": "median_price_kg",
+    "value": 3.333333333
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e76",
+    "district": "Mocimboa",
+    "date": "2020-12-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e77",
+    "district": "Mocimboa",
+    "date": "2021-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e78",
+    "district": "Mocimboa",
+    "date": "2021-02-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e79",
     "district": "Mocimboa",
     "date": "2021-03-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff9c",
+    "_id": "6b28a65b2c22ec01b1053e7a",
+    "district": "Mocimboa",
+    "date": "2021-04-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e7b",
+    "district": "Mocimboa",
+    "date": "2021-05-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e7c",
     "district": "Mocimboa",
     "date": "2021-06-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff9e",
+    "_id": "6b28a65b2c22ec01b1053e7d",
+    "district": "Mocimboa",
+    "date": "2021-07-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e7e",
     "district": "Mocimboa",
     "date": "2021-08-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ff9f",
+    "_id": "6b28a65b2c22ec01b1053e7f",
     "district": "Mocimboa",
     "date": "2021-09-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ffa4",
+    "_id": "6b28a65b2c22ec01b1053e80",
+    "district": "Mocimboa",
+    "date": "2021-10-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e81",
+    "district": "Mocimboa",
+    "date": "2021-11-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e82",
+    "district": "Mocimboa",
+    "date": "2021-12-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e83",
+    "district": "Mocimboa",
+    "date": "2022-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e84",
     "district": "Mocimboa",
     "date": "2022-02-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ffaa",
+    "_id": "6b28a65b2c22ec01b1053e85",
+    "district": "Mocimboa",
+    "date": "2022-03-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e86",
+    "district": "Mocimboa",
+    "date": "2022-04-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e87",
+    "district": "Mocimboa",
+    "date": "2022-05-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e88",
+    "district": "Mocimboa",
+    "date": "2022-06-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e89",
+    "district": "Mocimboa",
+    "date": "2022-07-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e8a",
     "district": "Mocimboa",
     "date": "2022-08-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ffab",
+    "_id": "6b28a65b2c22ec01b1053e8b",
     "district": "Mocimboa",
     "date": "2022-09-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ffad",
+    "_id": "6b28a65b2c22ec01b1053e8c",
+    "district": "Mocimboa",
+    "date": "2022-10-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e8d",
     "district": "Mocimboa",
     "date": "2022-11-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ffae",
+    "_id": "6b28a65b2c22ec01b1053e8e",
     "district": "Mocimboa",
     "date": "2022-12-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ffb3",
+    "_id": "6b28a65b2c22ec01b1053e8f",
+    "district": "Mocimboa",
+    "date": "2023-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e90",
+    "district": "Mocimboa",
+    "date": "2023-02-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e91",
+    "district": "Mocimboa",
+    "date": "2023-03-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e92",
+    "district": "Mocimboa",
+    "date": "2023-04-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e93",
     "district": "Mocimboa",
     "date": "2023-05-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ffb5",
+    "_id": "6b28a65b2c22ec01b1053e94",
+    "district": "Mocimboa",
+    "date": "2023-06-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e95",
     "district": "Mocimboa",
     "date": "2023-07-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ffb8",
+    "_id": "6b28a65b2c22ec01b1053e96",
+    "district": "Mocimboa",
+    "date": "2023-08-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e97",
+    "district": "Mocimboa",
+    "date": "2023-09-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e98",
     "district": "Mocimboa",
     "date": "2023-10-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4201ffc4",
+    "_id": "6b28a65b2c22ec01b1053e99",
+    "district": "Mocimboa",
+    "date": "2023-11-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e9a",
+    "district": "Mocimboa",
+    "date": "2023-12-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e9b",
+    "district": "Mocimboa",
+    "date": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e9c",
+    "district": "Mocimboa",
+    "date": "2024-02-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e9d",
+    "district": "Mocimboa",
+    "date": "2024-03-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e9e",
+    "district": "Mocimboa",
+    "date": "2024-04-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053e9f",
+    "district": "Mocimboa",
+    "date": "2024-05-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ea0",
+    "district": "Mocimboa",
+    "date": "2024-06-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ea1",
+    "district": "Mocimboa",
+    "date": "2024-07-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ea2",
+    "district": "Mocimboa",
+    "date": "2024-08-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ea3",
+    "district": "Mocimboa",
+    "date": "2024-09-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ea4",
     "district": "Mocimboa",
     "date": "2024-10-01T00:00:00.000Z",
     "n": 5,
@@ -2593,7 +748,44 @@
     "value": 10.4
   },
   {
-    "_id": "6b2602041143fdfa4201ffca",
+    "_id": "6b28a65b2c22ec01b1053ea5",
+    "district": "Mocimboa",
+    "date": "2024-10-01T00:00:00.000Z",
+    "n": 5,
+    "metric": "trip_duration",
+    "value": 8
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ea6",
+    "district": "Mocimboa",
+    "date": "2024-10-01T00:00:00.000Z",
+    "n": 5,
+    "metric": "median_cpue",
+    "value": 0.075644213
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ea7",
+    "district": "Mocimboa",
+    "date": "2024-10-01T00:00:00.000Z",
+    "n": 5,
+    "metric": "median_rpue",
+    "value": 29.166666667
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ea8",
+    "district": "Mocimboa",
+    "date": "2024-10-01T00:00:00.000Z",
+    "n": 5,
+    "metric": "median_price_kg",
+    "value": 385.576974569
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ea9",
+    "district": "Mocimboa",
+    "date": "2024-11-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053eaa",
     "district": "Mocimboa",
     "date": "2024-12-01T00:00:00.000Z",
     "n": 238,
@@ -2601,7 +793,14 @@
     "value": 6.941176471
   },
   {
-    "_id": "6b2602041143fdfa4201ffcc",
+    "_id": "6b28a65b2c22ec01b1053eab",
+    "district": "Mocimboa",
+    "date": "2024-12-01T00:00:00.000Z",
+    "n": 238,
+    "metric": "trip_duration"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053eac",
     "district": "Mocimboa",
     "date": "2024-12-01T00:00:00.000Z",
     "n": 238,
@@ -2609,14 +808,46 @@
     "value": 0.225413918
   },
   {
-    "_id": "6b2602041143fdfa4201ffd0",
+    "_id": "6b28a65b2c22ec01b1053ead",
+    "district": "Mocimboa",
+    "date": "2024-12-01T00:00:00.000Z",
+    "n": 238,
+    "metric": "median_rpue",
+    "value": 49.691358025
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053eae",
+    "district": "Mocimboa",
+    "date": "2024-12-01T00:00:00.000Z",
+    "n": 238,
+    "metric": "median_price_kg",
+    "value": 209.248927313
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053eaf",
+    "district": "Mocimboa",
+    "date": "2025-01-01T00:00:00.000Z",
+    "n": 270,
+    "metric": "n_fishers",
+    "value": 5.562962963
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053eb0",
     "district": "Mocimboa",
     "date": "2025-01-01T00:00:00.000Z",
     "n": 270,
     "metric": "trip_duration"
   },
   {
-    "_id": "6b2602041143fdfa4201ffd2",
+    "_id": "6b28a65b2c22ec01b1053eb1",
+    "district": "Mocimboa",
+    "date": "2025-01-01T00:00:00.000Z",
+    "n": 270,
+    "metric": "median_cpue",
+    "value": 0.496388404
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053eb2",
     "district": "Mocimboa",
     "date": "2025-01-01T00:00:00.000Z",
     "n": 270,
@@ -2624,7 +855,15 @@
     "value": 75
   },
   {
-    "_id": "6b2602041143fdfa4201ffd4",
+    "_id": "6b28a65b2c22ec01b1053eb3",
+    "district": "Mocimboa",
+    "date": "2025-01-01T00:00:00.000Z",
+    "n": 270,
+    "metric": "median_price_kg",
+    "value": 134.803034819
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053eb4",
     "district": "Mocimboa",
     "date": "2025-02-01T00:00:00.000Z",
     "n": 827,
@@ -2632,7 +871,30 @@
     "value": 6.041112455
   },
   {
-    "_id": "6b2602041143fdfa4201ffd8",
+    "_id": "6b28a65b2c22ec01b1053eb5",
+    "district": "Mocimboa",
+    "date": "2025-02-01T00:00:00.000Z",
+    "n": 827,
+    "metric": "trip_duration"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053eb6",
+    "district": "Mocimboa",
+    "date": "2025-02-01T00:00:00.000Z",
+    "n": 827,
+    "metric": "median_cpue",
+    "value": 1.067727644
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053eb7",
+    "district": "Mocimboa",
+    "date": "2025-02-01T00:00:00.000Z",
+    "n": 827,
+    "metric": "median_rpue",
+    "value": 95
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053eb8",
     "district": "Mocimboa",
     "date": "2025-02-01T00:00:00.000Z",
     "n": 827,
@@ -2640,7 +902,7 @@
     "value": 100
   },
   {
-    "_id": "6b2602041143fdfa4201ffd9",
+    "_id": "6b28a65b2c22ec01b1053eb9",
     "district": "Mocimboa",
     "date": "2025-03-01T00:00:00.000Z",
     "n": 1251,
@@ -2648,7 +910,14 @@
     "value": 5.044764189
   },
   {
-    "_id": "6b2602041143fdfa4201ffdb",
+    "_id": "6b28a65b2c22ec01b1053eba",
+    "district": "Mocimboa",
+    "date": "2025-03-01T00:00:00.000Z",
+    "n": 1251,
+    "metric": "trip_duration"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ebb",
     "district": "Mocimboa",
     "date": "2025-03-01T00:00:00.000Z",
     "n": 1251,
@@ -2656,7 +925,23 @@
     "value": 1.020408163
   },
   {
-    "_id": "6b2602041143fdfa4201ffde",
+    "_id": "6b28a65b2c22ec01b1053ebc",
+    "district": "Mocimboa",
+    "date": "2025-03-01T00:00:00.000Z",
+    "n": 1251,
+    "metric": "median_rpue",
+    "value": 80
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ebd",
+    "district": "Mocimboa",
+    "date": "2025-03-01T00:00:00.000Z",
+    "n": 1251,
+    "metric": "median_price_kg",
+    "value": 98.75520511
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ebe",
     "district": "Mocimboa",
     "date": "2025-04-01T00:00:00.000Z",
     "n": 1144,
@@ -2664,7 +949,77 @@
     "value": 5.270979021
   },
   {
-    "_id": "6b2602041143fdfa4201ffe8",
+    "_id": "6b28a65b2c22ec01b1053ebf",
+    "district": "Mocimboa",
+    "date": "2025-04-01T00:00:00.000Z",
+    "n": 1144,
+    "metric": "trip_duration"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ec0",
+    "district": "Mocimboa",
+    "date": "2025-04-01T00:00:00.000Z",
+    "n": 1144,
+    "metric": "median_cpue",
+    "value": 0.875
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ec1",
+    "district": "Mocimboa",
+    "date": "2025-04-01T00:00:00.000Z",
+    "n": 1144,
+    "metric": "median_rpue",
+    "value": 67.063492063
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ec2",
+    "district": "Mocimboa",
+    "date": "2025-04-01T00:00:00.000Z",
+    "n": 1144,
+    "metric": "median_price_kg",
+    "value": 100
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ec3",
+    "district": "Mocimboa",
+    "date": "2025-05-01T00:00:00.000Z",
+    "n": 1524,
+    "metric": "n_fishers",
+    "value": 5.05183727
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ec4",
+    "district": "Mocimboa",
+    "date": "2025-05-01T00:00:00.000Z",
+    "n": 1524,
+    "metric": "trip_duration"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ec5",
+    "district": "Mocimboa",
+    "date": "2025-05-01T00:00:00.000Z",
+    "n": 1524,
+    "metric": "median_cpue",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ec6",
+    "district": "Mocimboa",
+    "date": "2025-05-01T00:00:00.000Z",
+    "n": 1524,
+    "metric": "median_rpue",
+    "value": 83.333333333
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ec7",
+    "district": "Mocimboa",
+    "date": "2025-05-01T00:00:00.000Z",
+    "n": 1524,
+    "metric": "median_price_kg",
+    "value": 100.571428571
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ec8",
     "district": "Mocimboa",
     "date": "2025-06-01T00:00:00.000Z",
     "n": 1389,
@@ -2672,7 +1027,53 @@
     "value": 4.575953924
   },
   {
-    "_id": "6b2602041143fdfa4201ffef",
+    "_id": "6b28a65b2c22ec01b1053ec9",
+    "district": "Mocimboa",
+    "date": "2025-06-01T00:00:00.000Z",
+    "n": 1389,
+    "metric": "trip_duration"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053eca",
+    "district": "Mocimboa",
+    "date": "2025-06-01T00:00:00.000Z",
+    "n": 1389,
+    "metric": "median_cpue",
+    "value": 1.14689954
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ecb",
+    "district": "Mocimboa",
+    "date": "2025-06-01T00:00:00.000Z",
+    "n": 1389,
+    "metric": "median_rpue",
+    "value": 92.5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ecc",
+    "district": "Mocimboa",
+    "date": "2025-06-01T00:00:00.000Z",
+    "n": 1389,
+    "metric": "median_price_kg",
+    "value": 116.666666667
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ecd",
+    "district": "Mocimboa",
+    "date": "2025-07-01T00:00:00.000Z",
+    "n": 1539,
+    "metric": "n_fishers",
+    "value": 4.37037037
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ece",
+    "district": "Mocimboa",
+    "date": "2025-07-01T00:00:00.000Z",
+    "n": 1539,
+    "metric": "trip_duration"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ecf",
     "district": "Mocimboa",
     "date": "2025-07-01T00:00:00.000Z",
     "n": 1539,
@@ -2680,7 +1081,7 @@
     "value": 1.246782974
   },
   {
-    "_id": "6b2602041143fdfa4201fff0",
+    "_id": "6b28a65b2c22ec01b1053ed0",
     "district": "Mocimboa",
     "date": "2025-07-01T00:00:00.000Z",
     "n": 1539,
@@ -2688,14 +1089,46 @@
     "value": 100
   },
   {
-    "_id": "6b2602041143fdfa4201fff3",
+    "_id": "6b28a65b2c22ec01b1053ed1",
+    "district": "Mocimboa",
+    "date": "2025-07-01T00:00:00.000Z",
+    "n": 1539,
+    "metric": "median_price_kg",
+    "value": 123.333333333
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ed2",
+    "district": "Mocimboa",
+    "date": "2025-08-01T00:00:00.000Z",
+    "n": 1741,
+    "metric": "n_fishers",
+    "value": 4.020677771
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ed3",
     "district": "Mocimboa",
     "date": "2025-08-01T00:00:00.000Z",
     "n": 1741,
     "metric": "trip_duration"
   },
   {
-    "_id": "6b2602041143fdfa4201fff6",
+    "_id": "6b28a65b2c22ec01b1053ed4",
+    "district": "Mocimboa",
+    "date": "2025-08-01T00:00:00.000Z",
+    "n": 1741,
+    "metric": "median_cpue",
+    "value": 1.376130297
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ed5",
+    "district": "Mocimboa",
+    "date": "2025-08-01T00:00:00.000Z",
+    "n": 1741,
+    "metric": "median_rpue",
+    "value": 100
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ed6",
     "district": "Mocimboa",
     "date": "2025-08-01T00:00:00.000Z",
     "n": 1741,
@@ -2703,7 +1136,7 @@
     "value": 130
   },
   {
-    "_id": "6b2602041143fdfa4201fff7",
+    "_id": "6b28a65b2c22ec01b1053ed7",
     "district": "Mocimboa",
     "date": "2025-09-01T00:00:00.000Z",
     "n": 1462,
@@ -2711,14 +1144,14 @@
     "value": 3.761969904
   },
   {
-    "_id": "6b2602041143fdfa4201fff8",
+    "_id": "6b28a65b2c22ec01b1053ed8",
     "district": "Mocimboa",
     "date": "2025-09-01T00:00:00.000Z",
     "n": 1462,
     "metric": "trip_duration"
   },
   {
-    "_id": "6b2602041143fdfa4201fff9",
+    "_id": "6b28a65b2c22ec01b1053ed9",
     "district": "Mocimboa",
     "date": "2025-09-01T00:00:00.000Z",
     "n": 1462,
@@ -2726,7 +1159,38 @@
     "value": 1.975320274
   },
   {
-    "_id": "6b2602041143fdfa4201fffe",
+    "_id": "6b28a65b2c22ec01b1053eda",
+    "district": "Mocimboa",
+    "date": "2025-09-01T00:00:00.000Z",
+    "n": 1462,
+    "metric": "median_rpue",
+    "value": 116.666666667
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053edb",
+    "district": "Mocimboa",
+    "date": "2025-09-01T00:00:00.000Z",
+    "n": 1462,
+    "metric": "median_price_kg",
+    "value": 142.002868144
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053edc",
+    "district": "Mocimboa",
+    "date": "2025-10-01T00:00:00.000Z",
+    "n": 1589,
+    "metric": "n_fishers",
+    "value": 4.13971051
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053edd",
+    "district": "Mocimboa",
+    "date": "2025-10-01T00:00:00.000Z",
+    "n": 1589,
+    "metric": "trip_duration"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ede",
     "district": "Mocimboa",
     "date": "2025-10-01T00:00:00.000Z",
     "n": 1589,
@@ -2734,7 +1198,23 @@
     "value": 1.650890706
   },
   {
-    "_id": "6b2602041143fdfa42020001",
+    "_id": "6b28a65b2c22ec01b1053edf",
+    "district": "Mocimboa",
+    "date": "2025-10-01T00:00:00.000Z",
+    "n": 1589,
+    "metric": "median_rpue",
+    "value": 109.375
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ee0",
+    "district": "Mocimboa",
+    "date": "2025-10-01T00:00:00.000Z",
+    "n": 1589,
+    "metric": "median_price_kg",
+    "value": 130
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ee1",
     "district": "Mocimboa",
     "date": "2025-11-01T00:00:00.000Z",
     "n": 1616,
@@ -2742,14 +1222,69 @@
     "value": 4.166460396
   },
   {
-    "_id": "6b2602041143fdfa42020007",
+    "_id": "6b28a65b2c22ec01b1053ee2",
+    "district": "Mocimboa",
+    "date": "2025-11-01T00:00:00.000Z",
+    "n": 1616,
+    "metric": "trip_duration"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ee3",
+    "district": "Mocimboa",
+    "date": "2025-11-01T00:00:00.000Z",
+    "n": 1616,
+    "metric": "median_cpue",
+    "value": 1.6
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ee4",
+    "district": "Mocimboa",
+    "date": "2025-11-01T00:00:00.000Z",
+    "n": 1616,
+    "metric": "median_rpue",
+    "value": 109.6875
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ee5",
+    "district": "Mocimboa",
+    "date": "2025-11-01T00:00:00.000Z",
+    "n": 1616,
+    "metric": "median_price_kg",
+    "value": 140
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ee6",
+    "district": "Mocimboa",
+    "date": "2025-12-01T00:00:00.000Z",
+    "n": 1377,
+    "metric": "n_fishers",
+    "value": 4.024691358
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ee7",
     "district": "Mocimboa",
     "date": "2025-12-01T00:00:00.000Z",
     "n": 1377,
     "metric": "trip_duration"
   },
   {
-    "_id": "6b2602041143fdfa4202000a",
+    "_id": "6b28a65b2c22ec01b1053ee8",
+    "district": "Mocimboa",
+    "date": "2025-12-01T00:00:00.000Z",
+    "n": 1377,
+    "metric": "median_cpue",
+    "value": 1.666666667
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ee9",
+    "district": "Mocimboa",
+    "date": "2025-12-01T00:00:00.000Z",
+    "n": 1377,
+    "metric": "median_rpue",
+    "value": 120
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053eea",
     "district": "Mocimboa",
     "date": "2025-12-01T00:00:00.000Z",
     "n": 1377,
@@ -2757,127 +1292,84 @@
     "value": 145.22367095
   },
   {
-    "_id": "6b2602041143fdfa4202000c",
+    "_id": "6b28a65b2c22ec01b1053eeb",
+    "district": "Mocimboa",
+    "date": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053eec",
     "district": "Mocimboa",
     "date": "2026-02-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa420200f7",
-    "district": "Palma",
-    "date": "2020-03-01T00:00:00.000Z",
-    "n": 401,
-    "metric": "trip_duration",
-    "value": 4.990024938
+    "_id": "6b28a65b2c22ec01b1053eed",
+    "district": "Mocimboa",
+    "date": "2026-03-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa420200fb",
-    "district": "Palma",
-    "date": "2020-04-01T00:00:00.000Z",
-    "n": 13,
-    "metric": "n_fishers",
-    "value": 1.923076923
-  },
-  {
-    "_id": "6b2602041143fdfa420200fe",
-    "district": "Palma",
-    "date": "2020-04-01T00:00:00.000Z",
-    "n": 13,
-    "metric": "median_rpue",
-    "value": 20
-  },
-  {
-    "_id": "6b2602041143fdfa42020101",
-    "district": "Palma",
-    "date": "2020-06-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4202010a",
-    "district": "Palma",
-    "date": "2020-08-01T00:00:00.000Z",
-    "n": 2,
-    "metric": "median_rpue",
-    "value": 11.7
-  },
-  {
-    "_id": "6b2602041143fdfa4202010d",
-    "district": "Palma",
-    "date": "2020-09-01T00:00:00.000Z",
-    "n": 440,
-    "metric": "trip_duration",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa4202010e",
-    "district": "Palma",
-    "date": "2020-09-01T00:00:00.000Z",
-    "n": 440,
-    "metric": "median_cpue",
-    "value": 0.8
-  },
-  {
-    "_id": "6b2602041143fdfa42020110",
-    "district": "Palma",
-    "date": "2020-09-01T00:00:00.000Z",
-    "n": 440,
-    "metric": "median_price_kg",
-    "value": 14.75
-  },
-  {
-    "_id": "6b2602041143fdfa42020116",
-    "district": "Palma",
-    "date": "2020-11-01T00:00:00.000Z",
-    "n": 413,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa4202011b",
-    "district": "Palma",
-    "date": "2020-12-01T00:00:00.000Z",
-    "n": 422,
-    "metric": "n_fishers",
-    "value": 1.329383886
-  },
-  {
-    "_id": "6b2602041143fdfa4202011f",
-    "district": "Palma",
-    "date": "2020-12-01T00:00:00.000Z",
-    "n": 422,
-    "metric": "median_price_kg",
-    "value": 14.770833333
-  },
-  {
-    "_id": "6b2602041143fdfa42020120",
-    "district": "Palma",
-    "date": "2021-01-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020122",
-    "district": "Palma",
-    "date": "2021-03-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020124",
-    "district": "Palma",
-    "date": "2021-05-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4202000e",
+    "_id": "6b28a65b2c22ec01b1053eee",
     "district": "Mocimboa",
     "date": "2026-04-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa42020012",
+    "_id": "6b28a65b2c22ec01b1053eef",
+    "district": "Mocimboa",
+    "date": "2026-05-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ef0",
+    "district": "Mocimboa",
+    "date": "2026-06-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ef1",
+    "district": "Mocimboa",
+    "date": "2026-07-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ef2",
     "district": "Mocimboa",
     "date": "2026-08-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa42020013",
+    "_id": "6b28a65b2c22ec01b1053ef3",
     "district": "Mocimboa",
     "date": "2026-09-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa42020018",
+    "_id": "6b28a65b2c22ec01b1053ef4",
+    "district": "Palma",
+    "date": "2013-01-01T00:00:00.000Z",
+    "n": 5,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ef5",
+    "district": "Palma",
+    "date": "2013-01-01T00:00:00.000Z",
+    "n": 5,
+    "metric": "trip_duration",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ef6",
+    "district": "Palma",
+    "date": "2013-01-01T00:00:00.000Z",
+    "n": 5,
+    "metric": "median_cpue",
+    "value": 4
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ef7",
+    "district": "Palma",
+    "date": "2013-01-01T00:00:00.000Z",
+    "n": 5,
+    "metric": "median_rpue",
+    "value": 5.4
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ef8",
     "district": "Palma",
     "date": "2013-01-01T00:00:00.000Z",
     "n": 5,
@@ -2885,7 +1377,28 @@
     "value": 1
   },
   {
-    "_id": "6b2602041143fdfa4202001c",
+    "_id": "6b28a65b2c22ec01b1053ef9",
+    "district": "Palma",
+    "date": "2013-02-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053efa",
+    "district": "Palma",
+    "date": "2013-03-01T00:00:00.000Z",
+    "n": 2,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053efb",
+    "district": "Palma",
+    "date": "2013-03-01T00:00:00.000Z",
+    "n": 2,
+    "metric": "trip_duration",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053efc",
     "district": "Palma",
     "date": "2013-03-01T00:00:00.000Z",
     "n": 2,
@@ -2893,7 +1406,7 @@
     "value": 2.1
   },
   {
-    "_id": "6b2602041143fdfa4202001d",
+    "_id": "6b28a65b2c22ec01b1053efd",
     "district": "Palma",
     "date": "2013-03-01T00:00:00.000Z",
     "n": 2,
@@ -2901,7 +1414,7 @@
     "value": 7.3
   },
   {
-    "_id": "6b2602041143fdfa4202001e",
+    "_id": "6b28a65b2c22ec01b1053efe",
     "district": "Palma",
     "date": "2013-03-01T00:00:00.000Z",
     "n": 2,
@@ -2909,7 +1422,47 @@
     "value": 7.583333333
   },
   {
-    "_id": "6b2602041143fdfa42020024",
+    "_id": "6b28a65b2c22ec01b1053eff",
+    "district": "Palma",
+    "date": "2013-04-01T00:00:00.000Z",
+    "n": 31,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f00",
+    "district": "Palma",
+    "date": "2013-04-01T00:00:00.000Z",
+    "n": 31,
+    "metric": "trip_duration",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f01",
+    "district": "Palma",
+    "date": "2013-04-01T00:00:00.000Z",
+    "n": 31,
+    "metric": "median_cpue",
+    "value": 1.8
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f02",
+    "district": "Palma",
+    "date": "2013-04-01T00:00:00.000Z",
+    "n": 31,
+    "metric": "median_rpue",
+    "value": 1.6
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f03",
+    "district": "Palma",
+    "date": "2013-04-01T00:00:00.000Z",
+    "n": 31,
+    "metric": "median_price_kg",
+    "value": 0.833333333
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f04",
     "district": "Palma",
     "date": "2013-05-01T00:00:00.000Z",
     "n": 109,
@@ -2917,7 +1470,15 @@
     "value": 1
   },
   {
-    "_id": "6b2602041143fdfa42020026",
+    "_id": "6b28a65b2c22ec01b1053f05",
+    "district": "Palma",
+    "date": "2013-05-01T00:00:00.000Z",
+    "n": 109,
+    "metric": "trip_duration",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f06",
     "district": "Palma",
     "date": "2013-05-01T00:00:00.000Z",
     "n": 109,
@@ -2925,7 +1486,31 @@
     "value": 2
   },
   {
-    "_id": "6b2602041143fdfa4202002a",
+    "_id": "6b28a65b2c22ec01b1053f07",
+    "district": "Palma",
+    "date": "2013-05-01T00:00:00.000Z",
+    "n": 109,
+    "metric": "median_rpue",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f08",
+    "district": "Palma",
+    "date": "2013-05-01T00:00:00.000Z",
+    "n": 109,
+    "metric": "median_price_kg",
+    "value": 2
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f09",
+    "district": "Palma",
+    "date": "2013-06-01T00:00:00.000Z",
+    "n": 114,
+    "metric": "n_fishers",
+    "value": 1.157894737
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f0a",
     "district": "Palma",
     "date": "2013-06-01T00:00:00.000Z",
     "n": 114,
@@ -2933,7 +1518,7 @@
     "value": 5
   },
   {
-    "_id": "6b2602041143fdfa4202002b",
+    "_id": "6b28a65b2c22ec01b1053f0b",
     "district": "Palma",
     "date": "2013-06-01T00:00:00.000Z",
     "n": 114,
@@ -2941,7 +1526,47 @@
     "value": 1.4
   },
   {
-    "_id": "6b2602041143fdfa42020031",
+    "_id": "6b28a65b2c22ec01b1053f0c",
+    "district": "Palma",
+    "date": "2013-06-01T00:00:00.000Z",
+    "n": 114,
+    "metric": "median_rpue",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f0d",
+    "district": "Palma",
+    "date": "2013-06-01T00:00:00.000Z",
+    "n": 114,
+    "metric": "median_price_kg",
+    "value": 3.333333333
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f0e",
+    "district": "Palma",
+    "date": "2013-07-01T00:00:00.000Z",
+    "n": 193,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f0f",
+    "district": "Palma",
+    "date": "2013-07-01T00:00:00.000Z",
+    "n": 193,
+    "metric": "trip_duration",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f10",
+    "district": "Palma",
+    "date": "2013-07-01T00:00:00.000Z",
+    "n": 193,
+    "metric": "median_cpue",
+    "value": 1.2
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f11",
     "district": "Palma",
     "date": "2013-07-01T00:00:00.000Z",
     "n": 193,
@@ -2949,7 +1574,119 @@
     "value": 6
   },
   {
-    "_id": "6b2602041143fdfa42020040",
+    "_id": "6b28a65b2c22ec01b1053f12",
+    "district": "Palma",
+    "date": "2013-07-01T00:00:00.000Z",
+    "n": 193,
+    "metric": "median_price_kg",
+    "value": 4.666666667
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f13",
+    "district": "Palma",
+    "date": "2013-08-01T00:00:00.000Z",
+    "n": 141,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f14",
+    "district": "Palma",
+    "date": "2013-08-01T00:00:00.000Z",
+    "n": 141,
+    "metric": "trip_duration",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f15",
+    "district": "Palma",
+    "date": "2013-08-01T00:00:00.000Z",
+    "n": 141,
+    "metric": "median_cpue",
+    "value": 1.6
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f16",
+    "district": "Palma",
+    "date": "2013-08-01T00:00:00.000Z",
+    "n": 141,
+    "metric": "median_rpue",
+    "value": 6
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f17",
+    "district": "Palma",
+    "date": "2013-08-01T00:00:00.000Z",
+    "n": 141,
+    "metric": "median_price_kg",
+    "value": 3.75
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f18",
+    "district": "Palma",
+    "date": "2013-09-01T00:00:00.000Z",
+    "n": 182,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f19",
+    "district": "Palma",
+    "date": "2013-09-01T00:00:00.000Z",
+    "n": 182,
+    "metric": "trip_duration",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f1a",
+    "district": "Palma",
+    "date": "2013-09-01T00:00:00.000Z",
+    "n": 182,
+    "metric": "median_cpue",
+    "value": 2
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f1b",
+    "district": "Palma",
+    "date": "2013-09-01T00:00:00.000Z",
+    "n": 182,
+    "metric": "median_rpue",
+    "value": 6.1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f1c",
+    "district": "Palma",
+    "date": "2013-09-01T00:00:00.000Z",
+    "n": 182,
+    "metric": "median_price_kg",
+    "value": 3.854166667
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f1d",
+    "district": "Palma",
+    "date": "2013-10-01T00:00:00.000Z",
+    "n": 151,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f1e",
+    "district": "Palma",
+    "date": "2013-10-01T00:00:00.000Z",
+    "n": 151,
+    "metric": "trip_duration",
+    "value": 4.973509934
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f1f",
+    "district": "Palma",
+    "date": "2013-10-01T00:00:00.000Z",
+    "n": 151,
+    "metric": "median_cpue",
+    "value": 2
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f20",
     "district": "Palma",
     "date": "2013-10-01T00:00:00.000Z",
     "n": 151,
@@ -2957,7 +1694,15 @@
     "value": 7
   },
   {
-    "_id": "6b2602041143fdfa42020042",
+    "_id": "6b28a65b2c22ec01b1053f21",
+    "district": "Palma",
+    "date": "2013-10-01T00:00:00.000Z",
+    "n": 151,
+    "metric": "median_price_kg",
+    "value": 3.75
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f22",
     "district": "Palma",
     "date": "2013-11-01T00:00:00.000Z",
     "n": 190,
@@ -2965,7 +1710,7 @@
     "value": 1
   },
   {
-    "_id": "6b2602041143fdfa42020043",
+    "_id": "6b28a65b2c22ec01b1053f23",
     "district": "Palma",
     "date": "2013-11-01T00:00:00.000Z",
     "n": 190,
@@ -2973,7 +1718,31 @@
     "value": 4.984210526
   },
   {
-    "_id": "6b2602041143fdfa42020047",
+    "_id": "6b28a65b2c22ec01b1053f24",
+    "district": "Palma",
+    "date": "2013-11-01T00:00:00.000Z",
+    "n": 190,
+    "metric": "median_cpue",
+    "value": 2
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f25",
+    "district": "Palma",
+    "date": "2013-11-01T00:00:00.000Z",
+    "n": 190,
+    "metric": "median_rpue",
+    "value": 6
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f26",
+    "district": "Palma",
+    "date": "2013-11-01T00:00:00.000Z",
+    "n": 190,
+    "metric": "median_price_kg",
+    "value": 2.5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f27",
     "district": "Palma",
     "date": "2013-12-01T00:00:00.000Z",
     "n": 11,
@@ -2981,7 +1750,39 @@
     "value": 1
   },
   {
-    "_id": "6b2602041143fdfa4202004c",
+    "_id": "6b28a65b2c22ec01b1053f28",
+    "district": "Palma",
+    "date": "2013-12-01T00:00:00.000Z",
+    "n": 11,
+    "metric": "trip_duration",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f29",
+    "district": "Palma",
+    "date": "2013-12-01T00:00:00.000Z",
+    "n": 11,
+    "metric": "median_cpue",
+    "value": 3
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f2a",
+    "district": "Palma",
+    "date": "2013-12-01T00:00:00.000Z",
+    "n": 11,
+    "metric": "median_rpue",
+    "value": 7
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f2b",
+    "district": "Palma",
+    "date": "2013-12-01T00:00:00.000Z",
+    "n": 11,
+    "metric": "median_price_kg",
+    "value": 1.25
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f2c",
     "district": "Palma",
     "date": "2014-01-01T00:00:00.000Z",
     "n": 197,
@@ -2989,7 +1790,63 @@
     "value": 1
   },
   {
-    "_id": "6b2602041143fdfa42020054",
+    "_id": "6b28a65b2c22ec01b1053f2d",
+    "district": "Palma",
+    "date": "2014-01-01T00:00:00.000Z",
+    "n": 197,
+    "metric": "trip_duration",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f2e",
+    "district": "Palma",
+    "date": "2014-01-01T00:00:00.000Z",
+    "n": 197,
+    "metric": "median_cpue",
+    "value": 1.6
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f2f",
+    "district": "Palma",
+    "date": "2014-01-01T00:00:00.000Z",
+    "n": 197,
+    "metric": "median_rpue",
+    "value": 6
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f30",
+    "district": "Palma",
+    "date": "2014-01-01T00:00:00.000Z",
+    "n": 197,
+    "metric": "median_price_kg",
+    "value": 3
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f31",
+    "district": "Palma",
+    "date": "2014-02-01T00:00:00.000Z",
+    "n": 282,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f32",
+    "district": "Palma",
+    "date": "2014-02-01T00:00:00.000Z",
+    "n": 282,
+    "metric": "trip_duration",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f33",
+    "district": "Palma",
+    "date": "2014-02-01T00:00:00.000Z",
+    "n": 282,
+    "metric": "median_cpue",
+    "value": 1.2
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f34",
     "district": "Palma",
     "date": "2014-02-01T00:00:00.000Z",
     "n": 282,
@@ -2997,12 +1854,84 @@
     "value": 8
   },
   {
-    "_id": "6b2602041143fdfa4202005b",
+    "_id": "6b28a65b2c22ec01b1053f35",
+    "district": "Palma",
+    "date": "2014-02-01T00:00:00.000Z",
+    "n": 282,
+    "metric": "median_price_kg",
+    "value": 6
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f36",
+    "district": "Palma",
+    "date": "2014-03-01T00:00:00.000Z",
+    "n": 242,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f37",
+    "district": "Palma",
+    "date": "2014-03-01T00:00:00.000Z",
+    "n": 242,
+    "metric": "trip_duration",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f38",
+    "district": "Palma",
+    "date": "2014-03-01T00:00:00.000Z",
+    "n": 242,
+    "metric": "median_cpue",
+    "value": 1.6
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f39",
+    "district": "Palma",
+    "date": "2014-03-01T00:00:00.000Z",
+    "n": 242,
+    "metric": "median_rpue",
+    "value": 6
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f3a",
+    "district": "Palma",
+    "date": "2014-03-01T00:00:00.000Z",
+    "n": 242,
+    "metric": "median_price_kg",
+    "value": 4
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f3b",
     "district": "Palma",
     "date": "2014-04-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4202005f",
+    "_id": "6b28a65b2c22ec01b1053f3c",
+    "district": "Palma",
+    "date": "2014-05-01T00:00:00.000Z",
+    "n": 143,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f3d",
+    "district": "Palma",
+    "date": "2014-05-01T00:00:00.000Z",
+    "n": 143,
+    "metric": "trip_duration",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f3e",
+    "district": "Palma",
+    "date": "2014-05-01T00:00:00.000Z",
+    "n": 143,
+    "metric": "median_cpue",
+    "value": 1.4
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f3f",
     "district": "Palma",
     "date": "2014-05-01T00:00:00.000Z",
     "n": 143,
@@ -3010,7 +1939,15 @@
     "value": 6.6
   },
   {
-    "_id": "6b2602041143fdfa42020061",
+    "_id": "6b28a65b2c22ec01b1053f40",
+    "district": "Palma",
+    "date": "2014-05-01T00:00:00.000Z",
+    "n": 143,
+    "metric": "median_price_kg",
+    "value": 4.4
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f41",
     "district": "Palma",
     "date": "2014-06-01T00:00:00.000Z",
     "n": 376,
@@ -3018,7 +1955,71 @@
     "value": 1.021276596
   },
   {
-    "_id": "6b2602041143fdfa4202006a",
+    "_id": "6b28a65b2c22ec01b1053f42",
+    "district": "Palma",
+    "date": "2014-06-01T00:00:00.000Z",
+    "n": 376,
+    "metric": "trip_duration",
+    "value": 4.984042553
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f43",
+    "district": "Palma",
+    "date": "2014-06-01T00:00:00.000Z",
+    "n": 376,
+    "metric": "median_cpue",
+    "value": 1.6
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f44",
+    "district": "Palma",
+    "date": "2014-06-01T00:00:00.000Z",
+    "n": 376,
+    "metric": "median_rpue",
+    "value": 6
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f45",
+    "district": "Palma",
+    "date": "2014-06-01T00:00:00.000Z",
+    "n": 376,
+    "metric": "median_price_kg",
+    "value": 3.608695652
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f46",
+    "district": "Palma",
+    "date": "2014-07-01T00:00:00.000Z",
+    "n": 490,
+    "metric": "n_fishers",
+    "value": 1.03877551
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f47",
+    "district": "Palma",
+    "date": "2014-07-01T00:00:00.000Z",
+    "n": 490,
+    "metric": "trip_duration",
+    "value": 4.985714286
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f48",
+    "district": "Palma",
+    "date": "2014-07-01T00:00:00.000Z",
+    "n": 490,
+    "metric": "median_cpue",
+    "value": 1.4
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f49",
+    "district": "Palma",
+    "date": "2014-07-01T00:00:00.000Z",
+    "n": 490,
+    "metric": "median_rpue",
+    "value": 7
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f4a",
     "district": "Palma",
     "date": "2014-07-01T00:00:00.000Z",
     "n": 490,
@@ -3026,7 +2027,39 @@
     "value": 4.75
   },
   {
-    "_id": "6b2602041143fdfa4202006f",
+    "_id": "6b28a65b2c22ec01b1053f4b",
+    "district": "Palma",
+    "date": "2014-08-01T00:00:00.000Z",
+    "n": 341,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f4c",
+    "district": "Palma",
+    "date": "2014-08-01T00:00:00.000Z",
+    "n": 341,
+    "metric": "trip_duration",
+    "value": 5.035190616
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f4d",
+    "district": "Palma",
+    "date": "2014-08-01T00:00:00.000Z",
+    "n": 341,
+    "metric": "median_cpue",
+    "value": 1.6
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f4e",
+    "district": "Palma",
+    "date": "2014-08-01T00:00:00.000Z",
+    "n": 341,
+    "metric": "median_rpue",
+    "value": 7.2
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f4f",
     "district": "Palma",
     "date": "2014-08-01T00:00:00.000Z",
     "n": 341,
@@ -3034,7 +2067,23 @@
     "value": 4.5
   },
   {
-    "_id": "6b2602041143fdfa42020072",
+    "_id": "6b28a65b2c22ec01b1053f50",
+    "district": "Palma",
+    "date": "2014-09-01T00:00:00.000Z",
+    "n": 350,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f51",
+    "district": "Palma",
+    "date": "2014-09-01T00:00:00.000Z",
+    "n": 350,
+    "metric": "trip_duration",
+    "value": 4.988571429
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f52",
     "district": "Palma",
     "date": "2014-09-01T00:00:00.000Z",
     "n": 350,
@@ -3042,7 +2091,7 @@
     "value": 1.6
   },
   {
-    "_id": "6b2602041143fdfa42020073",
+    "_id": "6b28a65b2c22ec01b1053f53",
     "district": "Palma",
     "date": "2014-09-01T00:00:00.000Z",
     "n": 350,
@@ -3050,7 +2099,71 @@
     "value": 8
   },
   {
-    "_id": "6b2602041143fdfa4202007c",
+    "_id": "6b28a65b2c22ec01b1053f54",
+    "district": "Palma",
+    "date": "2014-09-01T00:00:00.000Z",
+    "n": 350,
+    "metric": "median_price_kg",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f55",
+    "district": "Palma",
+    "date": "2014-10-01T00:00:00.000Z",
+    "n": 426,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f56",
+    "district": "Palma",
+    "date": "2014-10-01T00:00:00.000Z",
+    "n": 426,
+    "metric": "trip_duration",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f57",
+    "district": "Palma",
+    "date": "2014-10-01T00:00:00.000Z",
+    "n": 426,
+    "metric": "median_cpue",
+    "value": 2
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f58",
+    "district": "Palma",
+    "date": "2014-10-01T00:00:00.000Z",
+    "n": 426,
+    "metric": "median_rpue",
+    "value": 7
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f59",
+    "district": "Palma",
+    "date": "2014-10-01T00:00:00.000Z",
+    "n": 426,
+    "metric": "median_price_kg",
+    "value": 3.8125
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f5a",
+    "district": "Palma",
+    "date": "2014-11-01T00:00:00.000Z",
+    "n": 334,
+    "metric": "n_fishers",
+    "value": 1.023952096
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f5b",
+    "district": "Palma",
+    "date": "2014-11-01T00:00:00.000Z",
+    "n": 334,
+    "metric": "trip_duration",
+    "value": 4.991017964
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f5c",
     "district": "Palma",
     "date": "2014-11-01T00:00:00.000Z",
     "n": 334,
@@ -3058,7 +2171,60 @@
     "value": 2
   },
   {
-    "_id": "6b2602041143fdfa42020084",
+    "_id": "6b28a65b2c22ec01b1053f5d",
+    "district": "Palma",
+    "date": "2014-11-01T00:00:00.000Z",
+    "n": 334,
+    "metric": "median_rpue",
+    "value": 9.4
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f5e",
+    "district": "Palma",
+    "date": "2014-11-01T00:00:00.000Z",
+    "n": 334,
+    "metric": "median_price_kg",
+    "value": 4.404166667
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f5f",
+    "district": "Palma",
+    "date": "2014-12-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f60",
+    "district": "Palma",
+    "date": "2015-01-01T00:00:00.000Z",
+    "n": 259,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f61",
+    "district": "Palma",
+    "date": "2015-01-01T00:00:00.000Z",
+    "n": 259,
+    "metric": "trip_duration",
+    "value": 4.961389961
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f62",
+    "district": "Palma",
+    "date": "2015-01-01T00:00:00.000Z",
+    "n": 259,
+    "metric": "median_cpue",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f63",
+    "district": "Palma",
+    "date": "2015-01-01T00:00:00.000Z",
+    "n": 259,
+    "metric": "median_rpue",
+    "value": 6.6
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f64",
     "district": "Palma",
     "date": "2015-01-01T00:00:00.000Z",
     "n": 259,
@@ -3066,7 +2232,103 @@
     "value": 7.142857143
   },
   {
-    "_id": "6b2602041143fdfa42020091",
+    "_id": "6b28a65b2c22ec01b1053f65",
+    "district": "Palma",
+    "date": "2015-02-01T00:00:00.000Z",
+    "n": 68,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f66",
+    "district": "Palma",
+    "date": "2015-02-01T00:00:00.000Z",
+    "n": 68,
+    "metric": "trip_duration",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f67",
+    "district": "Palma",
+    "date": "2015-02-01T00:00:00.000Z",
+    "n": 68,
+    "metric": "median_cpue",
+    "value": 1.2
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f68",
+    "district": "Palma",
+    "date": "2015-02-01T00:00:00.000Z",
+    "n": 68,
+    "metric": "median_rpue",
+    "value": 8
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f69",
+    "district": "Palma",
+    "date": "2015-02-01T00:00:00.000Z",
+    "n": 68,
+    "metric": "median_price_kg",
+    "value": 6.458333333
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f6a",
+    "district": "Palma",
+    "date": "2015-03-01T00:00:00.000Z",
+    "n": 111,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f6b",
+    "district": "Palma",
+    "date": "2015-03-01T00:00:00.000Z",
+    "n": 111,
+    "metric": "trip_duration",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f6c",
+    "district": "Palma",
+    "date": "2015-03-01T00:00:00.000Z",
+    "n": 111,
+    "metric": "median_cpue",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f6d",
+    "district": "Palma",
+    "date": "2015-03-01T00:00:00.000Z",
+    "n": 111,
+    "metric": "median_rpue",
+    "value": 7
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f6e",
+    "district": "Palma",
+    "date": "2015-03-01T00:00:00.000Z",
+    "n": 111,
+    "metric": "median_price_kg",
+    "value": 7.142857143
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f6f",
+    "district": "Palma",
+    "date": "2015-04-01T00:00:00.000Z",
+    "n": 99,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f70",
+    "district": "Palma",
+    "date": "2015-04-01T00:00:00.000Z",
+    "n": 99,
+    "metric": "trip_duration",
+    "value": 4.95959596
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f71",
     "district": "Palma",
     "date": "2015-04-01T00:00:00.000Z",
     "n": 99,
@@ -3074,7 +2336,15 @@
     "value": 1.4
   },
   {
-    "_id": "6b2602041143fdfa42020093",
+    "_id": "6b28a65b2c22ec01b1053f72",
+    "district": "Palma",
+    "date": "2015-04-01T00:00:00.000Z",
+    "n": 99,
+    "metric": "median_rpue",
+    "value": 7
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f73",
     "district": "Palma",
     "date": "2015-04-01T00:00:00.000Z",
     "n": 99,
@@ -3082,7 +2352,47 @@
     "value": 5
   },
   {
-    "_id": "6b2602041143fdfa42020099",
+    "_id": "6b28a65b2c22ec01b1053f74",
+    "district": "Palma",
+    "date": "2015-05-01T00:00:00.000Z",
+    "n": 107,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f75",
+    "district": "Palma",
+    "date": "2015-05-01T00:00:00.000Z",
+    "n": 107,
+    "metric": "trip_duration",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f76",
+    "district": "Palma",
+    "date": "2015-05-01T00:00:00.000Z",
+    "n": 107,
+    "metric": "median_cpue",
+    "value": 1.4
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f77",
+    "district": "Palma",
+    "date": "2015-05-01T00:00:00.000Z",
+    "n": 107,
+    "metric": "median_rpue",
+    "value": 6
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f78",
+    "district": "Palma",
+    "date": "2015-05-01T00:00:00.000Z",
+    "n": 107,
+    "metric": "median_price_kg",
+    "value": 6
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f79",
     "district": "Palma",
     "date": "2015-06-01T00:00:00.000Z",
     "n": 64,
@@ -3090,7 +2400,7 @@
     "value": 1
   },
   {
-    "_id": "6b2602041143fdfa4202009a",
+    "_id": "6b28a65b2c22ec01b1053f7a",
     "district": "Palma",
     "date": "2015-06-01T00:00:00.000Z",
     "n": 64,
@@ -3098,7 +2408,23 @@
     "value": 5
   },
   {
-    "_id": "6b2602041143fdfa4202009d",
+    "_id": "6b28a65b2c22ec01b1053f7b",
+    "district": "Palma",
+    "date": "2015-06-01T00:00:00.000Z",
+    "n": 64,
+    "metric": "median_cpue",
+    "value": 1.2
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f7c",
+    "district": "Palma",
+    "date": "2015-06-01T00:00:00.000Z",
+    "n": 64,
+    "metric": "median_rpue",
+    "value": 6.5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f7d",
     "district": "Palma",
     "date": "2015-06-01T00:00:00.000Z",
     "n": 64,
@@ -3106,7 +2432,23 @@
     "value": 5
   },
   {
-    "_id": "6b2602041143fdfa420200a0",
+    "_id": "6b28a65b2c22ec01b1053f7e",
+    "district": "Palma",
+    "date": "2015-07-01T00:00:00.000Z",
+    "n": 1,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f7f",
+    "district": "Palma",
+    "date": "2015-07-01T00:00:00.000Z",
+    "n": 1,
+    "metric": "trip_duration",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f80",
     "district": "Palma",
     "date": "2015-07-01T00:00:00.000Z",
     "n": 1,
@@ -3114,12 +2456,76 @@
     "value": 1.6
   },
   {
-    "_id": "6b2602041143fdfa420200a8",
+    "_id": "6b28a65b2c22ec01b1053f81",
+    "district": "Palma",
+    "date": "2015-07-01T00:00:00.000Z",
+    "n": 1,
+    "metric": "median_rpue",
+    "value": 7
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f82",
+    "district": "Palma",
+    "date": "2015-07-01T00:00:00.000Z",
+    "n": 1,
+    "metric": "median_price_kg",
+    "value": 4.375
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f83",
+    "district": "Palma",
+    "date": "2015-08-01T00:00:00.000Z",
+    "n": 1,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f84",
+    "district": "Palma",
+    "date": "2015-08-01T00:00:00.000Z",
+    "n": 1,
+    "metric": "trip_duration",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f85",
+    "district": "Palma",
+    "date": "2015-08-01T00:00:00.000Z",
+    "n": 1,
+    "metric": "median_cpue",
+    "value": 1.2
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f86",
+    "district": "Palma",
+    "date": "2015-08-01T00:00:00.000Z",
+    "n": 1,
+    "metric": "median_rpue",
+    "value": 10
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f87",
+    "district": "Palma",
+    "date": "2015-08-01T00:00:00.000Z",
+    "n": 1,
+    "metric": "median_price_kg",
+    "value": 8.333333333
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f88",
     "district": "Palma",
     "date": "2015-09-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa420200aa",
+    "_id": "6b28a65b2c22ec01b1053f89",
+    "district": "Palma",
+    "date": "2015-10-01T00:00:00.000Z",
+    "n": 4,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f8a",
     "district": "Palma",
     "date": "2015-10-01T00:00:00.000Z",
     "n": 4,
@@ -3127,7 +2533,15 @@
     "value": 5
   },
   {
-    "_id": "6b2602041143fdfa420200ac",
+    "_id": "6b28a65b2c22ec01b1053f8b",
+    "district": "Palma",
+    "date": "2015-10-01T00:00:00.000Z",
+    "n": 4,
+    "metric": "median_cpue",
+    "value": 2.2
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f8c",
     "district": "Palma",
     "date": "2015-10-01T00:00:00.000Z",
     "n": 4,
@@ -3135,7 +2549,7 @@
     "value": 6.9
   },
   {
-    "_id": "6b2602041143fdfa420200ad",
+    "_id": "6b28a65b2c22ec01b1053f8d",
     "district": "Palma",
     "date": "2015-10-01T00:00:00.000Z",
     "n": 4,
@@ -3143,7 +2557,23 @@
     "value": 4.041666667
   },
   {
-    "_id": "6b2602041143fdfa420200b0",
+    "_id": "6b28a65b2c22ec01b1053f8e",
+    "district": "Palma",
+    "date": "2015-11-01T00:00:00.000Z",
+    "n": 3,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f8f",
+    "district": "Palma",
+    "date": "2015-11-01T00:00:00.000Z",
+    "n": 3,
+    "metric": "trip_duration",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f90",
     "district": "Palma",
     "date": "2015-11-01T00:00:00.000Z",
     "n": 3,
@@ -3151,37 +2581,141 @@
     "value": 0.8
   },
   {
-    "_id": "6b2602041143fdfa420200b3",
+    "_id": "6b28a65b2c22ec01b1053f91",
+    "district": "Palma",
+    "date": "2015-11-01T00:00:00.000Z",
+    "n": 3,
+    "metric": "median_rpue",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f92",
+    "district": "Palma",
+    "date": "2015-11-01T00:00:00.000Z",
+    "n": 3,
+    "metric": "median_price_kg",
+    "value": 6.25
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f93",
     "district": "Palma",
     "date": "2015-12-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa420200bc",
+    "_id": "6b28a65b2c22ec01b1053f94",
+    "district": "Palma",
+    "date": "2016-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f95",
+    "district": "Palma",
+    "date": "2016-02-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f96",
+    "district": "Palma",
+    "date": "2016-03-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f97",
+    "district": "Palma",
+    "date": "2016-04-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f98",
+    "district": "Palma",
+    "date": "2016-05-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f99",
+    "district": "Palma",
+    "date": "2016-06-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f9a",
+    "district": "Palma",
+    "date": "2016-07-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f9b",
+    "district": "Palma",
+    "date": "2016-08-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f9c",
     "district": "Palma",
     "date": "2016-09-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa420200be",
+    "_id": "6b28a65b2c22ec01b1053f9d",
+    "district": "Palma",
+    "date": "2016-10-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053f9e",
     "district": "Palma",
     "date": "2016-11-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa420200c6",
+    "_id": "6b28a65b2c22ec01b1053f9f",
+    "district": "Palma",
+    "date": "2016-12-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fa0",
+    "district": "Palma",
+    "date": "2017-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fa1",
+    "district": "Palma",
+    "date": "2017-02-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fa2",
+    "district": "Palma",
+    "date": "2017-03-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fa3",
+    "district": "Palma",
+    "date": "2017-04-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fa4",
+    "district": "Palma",
+    "date": "2017-05-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fa5",
+    "district": "Palma",
+    "date": "2017-06-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fa6",
     "district": "Palma",
     "date": "2017-07-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa420200c7",
+    "_id": "6b28a65b2c22ec01b1053fa7",
     "district": "Palma",
     "date": "2017-08-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa420200c8",
+    "_id": "6b28a65b2c22ec01b1053fa8",
     "district": "Palma",
     "date": "2017-09-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa420200ca",
+    "_id": "6b28a65b2c22ec01b1053fa9",
+    "district": "Palma",
+    "date": "2017-10-01T00:00:00.000Z",
+    "n": 2,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053faa",
     "district": "Palma",
     "date": "2017-10-01T00:00:00.000Z",
     "n": 2,
@@ -3189,42 +2723,164 @@
     "value": 5
   },
   {
-    "_id": "6b2602041143fdfa420200d2",
+    "_id": "6b28a65b2c22ec01b1053fab",
+    "district": "Palma",
+    "date": "2017-10-01T00:00:00.000Z",
+    "n": 2,
+    "metric": "median_cpue",
+    "value": 2.1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fac",
+    "district": "Palma",
+    "date": "2017-10-01T00:00:00.000Z",
+    "n": 2,
+    "metric": "median_rpue",
+    "value": 17.8
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fad",
+    "district": "Palma",
+    "date": "2017-10-01T00:00:00.000Z",
+    "n": 2,
+    "metric": "median_price_kg",
+    "value": 11.464285714
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fae",
+    "district": "Palma",
+    "date": "2017-11-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053faf",
+    "district": "Palma",
+    "date": "2017-12-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fb0",
+    "district": "Palma",
+    "date": "2018-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fb1",
+    "district": "Palma",
+    "date": "2018-02-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fb2",
     "district": "Palma",
     "date": "2018-03-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa420200da",
+    "_id": "6b28a65b2c22ec01b1053fb3",
+    "district": "Palma",
+    "date": "2018-04-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fb4",
+    "district": "Palma",
+    "date": "2018-05-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fb5",
+    "district": "Palma",
+    "date": "2018-06-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fb6",
+    "district": "Palma",
+    "date": "2018-07-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fb7",
+    "district": "Palma",
+    "date": "2018-08-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fb8",
+    "district": "Palma",
+    "date": "2018-09-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fb9",
+    "district": "Palma",
+    "date": "2018-10-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fba",
     "district": "Palma",
     "date": "2018-11-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa420200db",
+    "_id": "6b28a65b2c22ec01b1053fbb",
     "district": "Palma",
     "date": "2018-12-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa420200dd",
+    "_id": "6b28a65b2c22ec01b1053fbc",
+    "district": "Palma",
+    "date": "2019-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fbd",
     "district": "Palma",
     "date": "2019-02-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa420200de",
+    "_id": "6b28a65b2c22ec01b1053fbe",
     "district": "Palma",
     "date": "2019-03-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa420200e0",
+    "_id": "6b28a65b2c22ec01b1053fbf",
+    "district": "Palma",
+    "date": "2019-04-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fc0",
     "district": "Palma",
     "date": "2019-05-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa420200e5",
+    "_id": "6b28a65b2c22ec01b1053fc1",
+    "district": "Palma",
+    "date": "2019-06-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fc2",
+    "district": "Palma",
+    "date": "2019-07-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fc3",
+    "district": "Palma",
+    "date": "2019-08-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fc4",
+    "district": "Palma",
+    "date": "2019-09-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fc5",
     "district": "Palma",
     "date": "2019-10-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa420200e8",
+    "_id": "6b28a65b2c22ec01b1053fc6",
+    "district": "Palma",
+    "date": "2019-11-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fc7",
+    "district": "Palma",
+    "date": "2019-12-01T00:00:00.000Z",
+    "n": 3,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fc8",
     "district": "Palma",
     "date": "2019-12-01T00:00:00.000Z",
     "n": 3,
@@ -3232,7 +2888,7 @@
     "value": 5
   },
   {
-    "_id": "6b2602041143fdfa420200e9",
+    "_id": "6b28a65b2c22ec01b1053fc9",
     "district": "Palma",
     "date": "2019-12-01T00:00:00.000Z",
     "n": 3,
@@ -3240,7 +2896,23 @@
     "value": 6
   },
   {
-    "_id": "6b2602041143fdfa420200ec",
+    "_id": "6b28a65b2c22ec01b1053fca",
+    "district": "Palma",
+    "date": "2019-12-01T00:00:00.000Z",
+    "n": 3,
+    "metric": "median_rpue",
+    "value": 26.6
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fcb",
+    "district": "Palma",
+    "date": "2019-12-01T00:00:00.000Z",
+    "n": 3,
+    "metric": "median_price_kg",
+    "value": 4.433333333
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fcc",
     "district": "Palma",
     "date": "2020-01-01T00:00:00.000Z",
     "n": 169,
@@ -3248,7 +2920,31 @@
     "value": 1
   },
   {
-    "_id": "6b2602041143fdfa420200f0",
+    "_id": "6b28a65b2c22ec01b1053fcd",
+    "district": "Palma",
+    "date": "2020-01-01T00:00:00.000Z",
+    "n": 169,
+    "metric": "trip_duration",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fce",
+    "district": "Palma",
+    "date": "2020-01-01T00:00:00.000Z",
+    "n": 169,
+    "metric": "median_cpue",
+    "value": 2
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fcf",
+    "district": "Palma",
+    "date": "2020-01-01T00:00:00.000Z",
+    "n": 169,
+    "metric": "median_rpue",
+    "value": 16
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fd0",
     "district": "Palma",
     "date": "2020-01-01T00:00:00.000Z",
     "n": 169,
@@ -3256,7 +2952,71 @@
     "value": 7
   },
   {
-    "_id": "6b2602041143fdfa420200f9",
+    "_id": "6b28a65b2c22ec01b1053fd1",
+    "district": "Palma",
+    "date": "2020-02-01T00:00:00.000Z",
+    "n": 426,
+    "metric": "n_fishers",
+    "value": 1.004694836
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fd2",
+    "district": "Palma",
+    "date": "2020-02-01T00:00:00.000Z",
+    "n": 426,
+    "metric": "trip_duration",
+    "value": 5.058685446
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fd3",
+    "district": "Palma",
+    "date": "2020-02-01T00:00:00.000Z",
+    "n": 426,
+    "metric": "median_cpue",
+    "value": 2.1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fd4",
+    "district": "Palma",
+    "date": "2020-02-01T00:00:00.000Z",
+    "n": 426,
+    "metric": "median_rpue",
+    "value": 14.6
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fd5",
+    "district": "Palma",
+    "date": "2020-02-01T00:00:00.000Z",
+    "n": 426,
+    "metric": "median_price_kg",
+    "value": 5.566666667
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fd6",
+    "district": "Palma",
+    "date": "2020-03-01T00:00:00.000Z",
+    "n": 401,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fd7",
+    "district": "Palma",
+    "date": "2020-03-01T00:00:00.000Z",
+    "n": 401,
+    "metric": "trip_duration",
+    "value": 4.990024938
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fd8",
+    "district": "Palma",
+    "date": "2020-03-01T00:00:00.000Z",
+    "n": 401,
+    "metric": "median_cpue",
+    "value": 1.2
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fd9",
     "district": "Palma",
     "date": "2020-03-01T00:00:00.000Z",
     "n": 401,
@@ -3264,7 +3024,23 @@
     "value": 13.6
   },
   {
-    "_id": "6b2602041143fdfa420200fc",
+    "_id": "6b28a65b2c22ec01b1053fda",
+    "district": "Palma",
+    "date": "2020-03-01T00:00:00.000Z",
+    "n": 401,
+    "metric": "median_price_kg",
+    "value": 9
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fdb",
+    "district": "Palma",
+    "date": "2020-04-01T00:00:00.000Z",
+    "n": 13,
+    "metric": "n_fishers",
+    "value": 1.923076923
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fdc",
     "district": "Palma",
     "date": "2020-04-01T00:00:00.000Z",
     "n": 13,
@@ -3272,7 +3048,41 @@
     "value": 5
   },
   {
-    "_id": "6b2602041143fdfa42020102",
+    "_id": "6b28a65b2c22ec01b1053fdd",
+    "district": "Palma",
+    "date": "2020-04-01T00:00:00.000Z",
+    "n": 13,
+    "metric": "median_cpue",
+    "value": 0.4
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fde",
+    "district": "Palma",
+    "date": "2020-04-01T00:00:00.000Z",
+    "n": 13,
+    "metric": "median_rpue",
+    "value": 20
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fdf",
+    "district": "Palma",
+    "date": "2020-04-01T00:00:00.000Z",
+    "n": 13,
+    "metric": "median_price_kg",
+    "value": 39
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fe0",
+    "district": "Palma",
+    "date": "2020-05-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fe1",
+    "district": "Palma",
+    "date": "2020-06-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fe2",
     "district": "Palma",
     "date": "2020-07-01T00:00:00.000Z",
     "n": 28,
@@ -3280,7 +3090,15 @@
     "value": 1
   },
   {
-    "_id": "6b2602041143fdfa42020104",
+    "_id": "6b28a65b2c22ec01b1053fe3",
+    "district": "Palma",
+    "date": "2020-07-01T00:00:00.000Z",
+    "n": 28,
+    "metric": "trip_duration",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fe4",
     "district": "Palma",
     "date": "2020-07-01T00:00:00.000Z",
     "n": 28,
@@ -3288,7 +3106,23 @@
     "value": 0.4
   },
   {
-    "_id": "6b2602041143fdfa42020107",
+    "_id": "6b28a65b2c22ec01b1053fe5",
+    "district": "Palma",
+    "date": "2020-07-01T00:00:00.000Z",
+    "n": 28,
+    "metric": "median_rpue",
+    "value": 9.2
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fe6",
+    "district": "Palma",
+    "date": "2020-07-01T00:00:00.000Z",
+    "n": 28,
+    "metric": "median_price_kg",
+    "value": 16
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fe7",
     "district": "Palma",
     "date": "2020-08-01T00:00:00.000Z",
     "n": 2,
@@ -3296,7 +3130,7 @@
     "value": 1
   },
   {
-    "_id": "6b2602041143fdfa42020108",
+    "_id": "6b28a65b2c22ec01b1053fe8",
     "district": "Palma",
     "date": "2020-08-01T00:00:00.000Z",
     "n": 2,
@@ -3304,7 +3138,79 @@
     "value": 5
   },
   {
-    "_id": "6b2602041143fdfa42020112",
+    "_id": "6b28a65b2c22ec01b1053fe9",
+    "district": "Palma",
+    "date": "2020-08-01T00:00:00.000Z",
+    "n": 2,
+    "metric": "median_cpue",
+    "value": 0.8
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fea",
+    "district": "Palma",
+    "date": "2020-08-01T00:00:00.000Z",
+    "n": 2,
+    "metric": "median_rpue",
+    "value": 11.7
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053feb",
+    "district": "Palma",
+    "date": "2020-08-01T00:00:00.000Z",
+    "n": 2,
+    "metric": "median_price_kg",
+    "value": 14.625
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fec",
+    "district": "Palma",
+    "date": "2020-09-01T00:00:00.000Z",
+    "n": 440,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fed",
+    "district": "Palma",
+    "date": "2020-09-01T00:00:00.000Z",
+    "n": 440,
+    "metric": "trip_duration",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fee",
+    "district": "Palma",
+    "date": "2020-09-01T00:00:00.000Z",
+    "n": 440,
+    "metric": "median_cpue",
+    "value": 0.8
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053fef",
+    "district": "Palma",
+    "date": "2020-09-01T00:00:00.000Z",
+    "n": 440,
+    "metric": "median_rpue",
+    "value": 11.3
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ff0",
+    "district": "Palma",
+    "date": "2020-09-01T00:00:00.000Z",
+    "n": 440,
+    "metric": "median_price_kg",
+    "value": 14.75
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ff1",
+    "district": "Palma",
+    "date": "2020-10-01T00:00:00.000Z",
+    "n": 933,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ff2",
     "district": "Palma",
     "date": "2020-10-01T00:00:00.000Z",
     "n": 933,
@@ -3312,7 +3218,23 @@
     "value": 4.977491961
   },
   {
-    "_id": "6b2602041143fdfa42020115",
+    "_id": "6b28a65b2c22ec01b1053ff3",
+    "district": "Palma",
+    "date": "2020-10-01T00:00:00.000Z",
+    "n": 933,
+    "metric": "median_cpue",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ff4",
+    "district": "Palma",
+    "date": "2020-10-01T00:00:00.000Z",
+    "n": 933,
+    "metric": "median_rpue",
+    "value": 14.6
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ff5",
     "district": "Palma",
     "date": "2020-10-01T00:00:00.000Z",
     "n": 933,
@@ -3320,7 +3242,15 @@
     "value": 14.285714286
   },
   {
-    "_id": "6b2602041143fdfa42020117",
+    "_id": "6b28a65b2c22ec01b1053ff6",
+    "district": "Palma",
+    "date": "2020-11-01T00:00:00.000Z",
+    "n": 413,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ff7",
     "district": "Palma",
     "date": "2020-11-01T00:00:00.000Z",
     "n": 413,
@@ -3328,7 +3258,39 @@
     "value": 4.99031477
   },
   {
-    "_id": "6b2602041143fdfa4202011c",
+    "_id": "6b28a65b2c22ec01b1053ff8",
+    "district": "Palma",
+    "date": "2020-11-01T00:00:00.000Z",
+    "n": 413,
+    "metric": "median_cpue",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ff9",
+    "district": "Palma",
+    "date": "2020-11-01T00:00:00.000Z",
+    "n": 413,
+    "metric": "median_rpue",
+    "value": 13.4
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ffa",
+    "district": "Palma",
+    "date": "2020-11-01T00:00:00.000Z",
+    "n": 413,
+    "metric": "median_price_kg",
+    "value": 11.25
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ffb",
+    "district": "Palma",
+    "date": "2020-12-01T00:00:00.000Z",
+    "n": 422,
+    "metric": "n_fishers",
+    "value": 1.329383886
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1053ffc",
     "district": "Palma",
     "date": "2020-12-01T00:00:00.000Z",
     "n": 422,
@@ -3336,7 +3298,7 @@
     "value": 4.954976303
   },
   {
-    "_id": "6b2602041143fdfa4202011d",
+    "_id": "6b28a65b2c22ec01b1053ffd",
     "district": "Palma",
     "date": "2020-12-01T00:00:00.000Z",
     "n": 422,
@@ -3344,7 +3306,7 @@
     "value": 1
   },
   {
-    "_id": "6b2602041143fdfa4202011e",
+    "_id": "6b28a65b2c22ec01b1053ffe",
     "district": "Palma",
     "date": "2020-12-01T00:00:00.000Z",
     "n": 422,
@@ -3352,561 +3314,68 @@
     "value": 16.6
   },
   {
-    "_id": "6b2602041143fdfa42020125",
+    "_id": "6b28a65b2c22ec01b1053fff",
+    "district": "Palma",
+    "date": "2020-12-01T00:00:00.000Z",
+    "n": 422,
+    "metric": "median_price_kg",
+    "value": 14.770833333
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054000",
+    "district": "Palma",
+    "date": "2021-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054001",
+    "district": "Palma",
+    "date": "2021-02-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054002",
+    "district": "Palma",
+    "date": "2021-03-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054003",
+    "district": "Palma",
+    "date": "2021-04-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054004",
+    "district": "Palma",
+    "date": "2021-05-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054005",
     "district": "Palma",
     "date": "2021-06-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa42020127",
+    "_id": "6b28a65b2c22ec01b1054006",
+    "district": "Palma",
+    "date": "2021-07-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054007",
     "district": "Palma",
     "date": "2021-08-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa42020129",
-    "district": "Palma",
-    "date": "2021-10-01T00:00:00.000Z",
-    "n": 1,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa4202012f",
-    "district": "Palma",
-    "date": "2021-12-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020130",
-    "district": "Palma",
-    "date": "2022-01-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020134",
-    "district": "Palma",
-    "date": "2022-05-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020138",
-    "district": "Palma",
-    "date": "2022-09-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4202013b",
-    "district": "Palma",
-    "date": "2022-12-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4202013f",
-    "district": "Palma",
-    "date": "2023-04-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020140",
-    "district": "Palma",
-    "date": "2023-05-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020144",
-    "district": "Palma",
-    "date": "2023-09-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020150",
-    "district": "Palma",
-    "date": "2024-08-01T00:00:00.000Z",
-    "n": 2,
-    "metric": "trip_duration",
-    "value": 5
-  },
-  {
-    "_id": "6b2602041143fdfa42020153",
-    "district": "Palma",
-    "date": "2024-08-01T00:00:00.000Z",
-    "n": 2,
-    "metric": "median_price_kg",
-    "value": 12.5
-  },
-  {
-    "_id": "6b2602041143fdfa42020155",
-    "district": "Palma",
-    "date": "2024-09-01T00:00:00.000Z",
-    "n": 2,
-    "metric": "trip_duration",
-    "value": 4
-  },
-  {
-    "_id": "6b2602041143fdfa42020159",
-    "district": "Palma",
-    "date": "2024-10-01T00:00:00.000Z",
-    "n": 50,
-    "metric": "n_fishers",
-    "value": 5.8
-  },
-  {
-    "_id": "6b2602041143fdfa4202015e",
-    "district": "Palma",
-    "date": "2024-11-01T00:00:00.000Z",
-    "n": 21,
-    "metric": "n_fishers",
-    "value": 5.571428571
-  },
-  {
-    "_id": "6b2602041143fdfa42020160",
-    "district": "Palma",
-    "date": "2024-11-01T00:00:00.000Z",
-    "n": 21,
-    "metric": "median_cpue",
-    "value": 2
-  },
-  {
-    "_id": "6b2602041143fdfa42020162",
-    "district": "Palma",
-    "date": "2024-11-01T00:00:00.000Z",
-    "n": 21,
-    "metric": "median_price_kg",
-    "value": 93.75
-  },
-  {
-    "_id": "6b2602041143fdfa42020164",
-    "district": "Palma",
-    "date": "2024-12-01T00:00:00.000Z",
-    "n": 258,
-    "metric": "trip_duration"
-  },
-  {
-    "_id": "6b2602041143fdfa42020165",
-    "district": "Palma",
-    "date": "2024-12-01T00:00:00.000Z",
-    "n": 258,
-    "metric": "median_cpue",
-    "value": 0.589663298
-  },
-  {
-    "_id": "6b2602041143fdfa42020166",
-    "district": "Palma",
-    "date": "2024-12-01T00:00:00.000Z",
-    "n": 258,
-    "metric": "median_rpue",
-    "value": 135.5
-  },
-  {
-    "_id": "6b2602041143fdfa42020167",
-    "district": "Palma",
-    "date": "2024-12-01T00:00:00.000Z",
-    "n": 258,
-    "metric": "median_price_kg",
-    "value": 170.309943124
-  },
-  {
-    "_id": "6b2602041143fdfa4202016a",
-    "district": "Palma",
-    "date": "2025-01-01T00:00:00.000Z",
-    "n": 385,
-    "metric": "median_cpue",
-    "value": 0.779452236
-  },
-  {
-    "_id": "6b2602041143fdfa4202016f",
-    "district": "Palma",
-    "date": "2025-02-01T00:00:00.000Z",
-    "n": 878,
-    "metric": "median_cpue",
-    "value": 0.928791396
-  },
-  {
-    "_id": "6b2602041143fdfa42020171",
-    "district": "Palma",
-    "date": "2025-02-01T00:00:00.000Z",
-    "n": 878,
-    "metric": "median_price_kg",
-    "value": 116.489714558
-  },
-  {
-    "_id": "6b2602041143fdfa42020175",
-    "district": "Palma",
-    "date": "2025-03-01T00:00:00.000Z",
-    "n": 1008,
-    "metric": "median_rpue",
-    "value": 166.666666667
-  },
-  {
-    "_id": "6b2602041143fdfa42020176",
-    "district": "Palma",
-    "date": "2025-03-01T00:00:00.000Z",
-    "n": 1008,
-    "metric": "median_price_kg",
-    "value": 93.095238095
-  },
-  {
-    "_id": "6b2602041143fdfa42020178",
-    "district": "Palma",
-    "date": "2025-04-01T00:00:00.000Z",
-    "n": 1268,
-    "metric": "trip_duration"
-  },
-  {
-    "_id": "6b2602041143fdfa4202017e",
-    "district": "Palma",
-    "date": "2025-05-01T00:00:00.000Z",
-    "n": 1782,
-    "metric": "median_cpue",
-    "value": 1.5
-  },
-  {
-    "_id": "6b2602041143fdfa4202017f",
-    "district": "Palma",
-    "date": "2025-05-01T00:00:00.000Z",
-    "n": 1782,
-    "metric": "median_rpue",
-    "value": 150
-  },
-  {
-    "_id": "6b2602041143fdfa42020184",
-    "district": "Palma",
-    "date": "2025-06-01T00:00:00.000Z",
-    "n": 1418,
-    "metric": "median_rpue",
-    "value": 135
-  },
-  {
-    "_id": "6b2602041143fdfa42020187",
-    "district": "Palma",
-    "date": "2025-07-01T00:00:00.000Z",
-    "n": 1184,
-    "metric": "trip_duration"
-  },
-  {
-    "_id": "6b2602041143fdfa42020192",
-    "district": "Palma",
-    "date": "2025-09-01T00:00:00.000Z",
-    "n": 1242,
-    "metric": "median_cpue",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa42020195",
-    "district": "Palma",
-    "date": "2025-10-01T00:00:00.000Z",
-    "n": 1343,
-    "metric": "n_fishers",
-    "value": 5.934475056
-  },
-  {
-    "_id": "6b2602041143fdfa42020199",
-    "district": "Palma",
-    "date": "2025-10-01T00:00:00.000Z",
-    "n": 1343,
-    "metric": "median_price_kg",
-    "value": 96.25
-  },
-  {
-    "_id": "6b2602041143fdfa420201a1",
-    "district": "Palma",
-    "date": "2025-12-01T00:00:00.000Z",
-    "n": 1155,
-    "metric": "median_cpue",
-    "value": 1.287534548
-  },
-  {
-    "_id": "6b2602041143fdfa420201a2",
-    "district": "Palma",
-    "date": "2025-12-01T00:00:00.000Z",
-    "n": 1155,
-    "metric": "median_rpue",
-    "value": 140.833333333
-  },
-  {
-    "_id": "6b2602041143fdfa420201a3",
-    "district": "Palma",
-    "date": "2025-12-01T00:00:00.000Z",
-    "n": 1155,
-    "metric": "median_price_kg",
-    "value": 100
-  },
-  {
-    "_id": "6b2602041143fdfa420201a6",
-    "district": "Palma",
-    "date": "2026-01-01T00:00:00.000Z",
-    "n": 36,
-    "metric": "median_cpue",
-    "value": 2.091666667
-  },
-  {
-    "_id": "6b2602041143fdfa420201a8",
-    "district": "Palma",
-    "date": "2026-01-01T00:00:00.000Z",
-    "n": 36,
-    "metric": "median_price_kg",
-    "value": 86.86673405
-  },
-  {
-    "_id": "6b2602041143fdfa420201b4",
-    "district": "Palma",
-    "date": "2026-04-01T00:00:00.000Z",
-    "n": 35,
-    "metric": "trip_duration",
-    "value": 3.971428571
-  },
-  {
-    "_id": "6b2602041143fdfa420201c3",
-    "district": "Palma",
-    "date": "2026-08-01T00:00:00.000Z",
-    "n": 13,
-    "metric": "n_fishers",
-    "value": 5.538461538
-  },
-  {
-    "_id": "6b2602041143fdfa420201c9",
-    "district": "Palma",
-    "date": "2026-09-01T00:00:00.000Z",
-    "n": 3,
-    "metric": "trip_duration",
-    "value": 4
-  },
-  {
-    "_id": "6b2602041143fdfa420201ca",
-    "district": "Palma",
-    "date": "2026-09-01T00:00:00.000Z",
-    "n": 3,
-    "metric": "median_cpue",
-    "value": 1.785714286
-  },
-  {
-    "_id": "6b2602041143fdfa42020128",
+    "_id": "6b28a65b2c22ec01b1054008",
     "district": "Palma",
     "date": "2021-09-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4202012d",
+    "_id": "6b28a65b2c22ec01b1054009",
     "district": "Palma",
     "date": "2021-10-01T00:00:00.000Z",
     "n": 1,
-    "metric": "median_price_kg",
-    "value": 100
-  },
-  {
-    "_id": "6b2602041143fdfa42020133",
-    "district": "Palma",
-    "date": "2022-04-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4202013c",
-    "district": "Palma",
-    "date": "2023-01-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4202013d",
-    "district": "Palma",
-    "date": "2023-02-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020147",
-    "district": "Palma",
-    "date": "2023-12-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020148",
-    "district": "Palma",
-    "date": "2024-01-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4202014d",
-    "district": "Palma",
-    "date": "2024-06-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4202014e",
-    "district": "Palma",
-    "date": "2024-07-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020158",
-    "district": "Palma",
-    "date": "2024-09-01T00:00:00.000Z",
-    "n": 2,
-    "metric": "median_price_kg",
-    "value": 37.49325567
-  },
-  {
-    "_id": "6b2602041143fdfa4202015b",
-    "district": "Palma",
-    "date": "2024-10-01T00:00:00.000Z",
-    "n": 50,
-    "metric": "median_cpue",
-    "value": 1.109009957
-  },
-  {
-    "_id": "6b2602041143fdfa42020161",
-    "district": "Palma",
-    "date": "2024-11-01T00:00:00.000Z",
-    "n": 21,
-    "metric": "median_rpue",
-    "value": 115
-  },
-  {
-    "_id": "6b2602041143fdfa42020163",
-    "district": "Palma",
-    "date": "2024-12-01T00:00:00.000Z",
-    "n": 258,
     "metric": "n_fishers",
-    "value": 4.127906977
+    "value": 1
   },
   {
-    "_id": "6b2602041143fdfa4202016c",
-    "district": "Palma",
-    "date": "2025-01-01T00:00:00.000Z",
-    "n": 385,
-    "metric": "median_price_kg",
-    "value": 86.833273773
-  },
-  {
-    "_id": "6b2602041143fdfa4202016d",
-    "district": "Palma",
-    "date": "2025-02-01T00:00:00.000Z",
-    "n": 878,
-    "metric": "n_fishers",
-    "value": 4.284738041
-  },
-  {
-    "_id": "6b2602041143fdfa4202017a",
-    "district": "Palma",
-    "date": "2025-04-01T00:00:00.000Z",
-    "n": 1268,
-    "metric": "median_rpue",
-    "value": 190.909090909
-  },
-  {
-    "_id": "6b2602041143fdfa4202017c",
-    "district": "Palma",
-    "date": "2025-05-01T00:00:00.000Z",
-    "n": 1782,
-    "metric": "n_fishers",
-    "value": 6.678451178
-  },
-  {
-    "_id": "6b2602041143fdfa4202017d",
-    "district": "Palma",
-    "date": "2025-05-01T00:00:00.000Z",
-    "n": 1782,
-    "metric": "trip_duration"
-  },
-  {
-    "_id": "6b2602041143fdfa42020185",
-    "district": "Palma",
-    "date": "2025-06-01T00:00:00.000Z",
-    "n": 1418,
-    "metric": "median_price_kg",
-    "value": 92.678571429
-  },
-  {
-    "_id": "6b2602041143fdfa42020188",
-    "district": "Palma",
-    "date": "2025-07-01T00:00:00.000Z",
-    "n": 1184,
-    "metric": "median_cpue",
-    "value": 1.25
-  },
-  {
-    "_id": "6b2602041143fdfa42020190",
-    "district": "Palma",
-    "date": "2025-09-01T00:00:00.000Z",
-    "n": 1242,
-    "metric": "n_fishers",
-    "value": 5.839774557
-  },
-  {
-    "_id": "6b2602041143fdfa42020196",
-    "district": "Palma",
-    "date": "2025-10-01T00:00:00.000Z",
-    "n": 1343,
-    "metric": "trip_duration"
-  },
-  {
-    "_id": "6b2602041143fdfa42020198",
-    "district": "Palma",
-    "date": "2025-10-01T00:00:00.000Z",
-    "n": 1343,
-    "metric": "median_rpue",
-    "value": 116.666666667
-  },
-  {
-    "_id": "6b2602041143fdfa4202019d",
-    "district": "Palma",
-    "date": "2025-11-01T00:00:00.000Z",
-    "n": 1529,
-    "metric": "median_rpue",
-    "value": 140
-  },
-  {
-    "_id": "6b2602041143fdfa420201b0",
-    "district": "Palma",
-    "date": "2026-03-01T00:00:00.000Z",
-    "n": 20,
-    "metric": "median_cpue",
-    "value": 2.083333333
-  },
-  {
-    "_id": "6b2602041143fdfa420201b9",
-    "district": "Palma",
-    "date": "2026-05-01T00:00:00.000Z",
-    "n": 13,
-    "metric": "trip_duration",
-    "value": 3.846153846
-  },
-  {
-    "_id": "6b2602041143fdfa420201bd",
-    "district": "Palma",
-    "date": "2026-06-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa420201be",
-    "district": "Palma",
-    "date": "2026-07-01T00:00:00.000Z",
-    "n": 15,
-    "metric": "n_fishers",
-    "value": 6.6
-  },
-  {
-    "_id": "6b2602041143fdfa420201bf",
-    "district": "Palma",
-    "date": "2026-07-01T00:00:00.000Z",
-    "n": 15,
-    "metric": "trip_duration",
-    "value": 3.933333333
-  },
-  {
-    "_id": "6b2602041143fdfa420201c6",
-    "district": "Palma",
-    "date": "2026-08-01T00:00:00.000Z",
-    "n": 13,
-    "metric": "median_rpue",
-    "value": 283.333333333
-  },
-  {
-    "_id": "6b2602041143fdfa420201c8",
-    "district": "Palma",
-    "date": "2026-09-01T00:00:00.000Z",
-    "n": 3,
-    "metric": "n_fishers",
-    "value": 8.666666667
-  },
-  {
-    "_id": "6b2602041143fdfa420201cb",
-    "district": "Palma",
-    "date": "2026-09-01T00:00:00.000Z",
-    "n": 3,
-    "metric": "median_rpue",
-    "value": 232.142857143
-  },
-  {
-    "_id": "6b2602041143fdfa420201cc",
-    "district": "Palma",
-    "date": "2026-09-01T00:00:00.000Z",
-    "n": 3,
-    "metric": "median_price_kg",
-    "value": 130
-  },
-  {
-    "_id": "6b2602041143fdfa4202012a",
+    "_id": "6b28a65b2c22ec01b105400a",
     "district": "Palma",
     "date": "2021-10-01T00:00:00.000Z",
     "n": 1,
@@ -3914,362 +3383,7 @@
     "value": 5
   },
   {
-    "_id": "6b2602041143fdfa4202012c",
-    "district": "Palma",
-    "date": "2021-10-01T00:00:00.000Z",
-    "n": 1,
-    "metric": "median_rpue",
-    "value": 20
-  },
-  {
-    "_id": "6b2602041143fdfa42020131",
-    "district": "Palma",
-    "date": "2022-02-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020135",
-    "district": "Palma",
-    "date": "2022-06-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020137",
-    "district": "Palma",
-    "date": "2022-08-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020141",
-    "district": "Palma",
-    "date": "2023-06-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020142",
-    "district": "Palma",
-    "date": "2023-07-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020146",
-    "district": "Palma",
-    "date": "2023-11-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa42020149",
-    "district": "Palma",
-    "date": "2024-02-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4202014b",
-    "district": "Palma",
-    "date": "2024-04-01T00:00:00.000Z"
-  },
-  {
-    "_id": "6b2602041143fdfa4202014f",
-    "district": "Palma",
-    "date": "2024-08-01T00:00:00.000Z",
-    "n": 2,
-    "metric": "n_fishers",
-    "value": 1
-  },
-  {
-    "_id": "6b2602041143fdfa42020152",
-    "district": "Palma",
-    "date": "2024-08-01T00:00:00.000Z",
-    "n": 2,
-    "metric": "median_rpue",
-    "value": 8
-  },
-  {
-    "_id": "6b2602041143fdfa42020154",
-    "district": "Palma",
-    "date": "2024-09-01T00:00:00.000Z",
-    "n": 2,
-    "metric": "n_fishers",
-    "value": 6.5
-  },
-  {
-    "_id": "6b2602041143fdfa42020157",
-    "district": "Palma",
-    "date": "2024-09-01T00:00:00.000Z",
-    "n": 2,
-    "metric": "median_rpue",
-    "value": 126.041666667
-  },
-  {
-    "_id": "6b2602041143fdfa4202015d",
-    "district": "Palma",
-    "date": "2024-10-01T00:00:00.000Z",
-    "n": 50,
-    "metric": "median_price_kg",
-    "value": 121.075523629
-  },
-  {
-    "_id": "6b2602041143fdfa4202016b",
-    "district": "Palma",
-    "date": "2025-01-01T00:00:00.000Z",
-    "n": 385,
-    "metric": "median_rpue",
-    "value": 100
-  },
-  {
-    "_id": "6b2602041143fdfa42020170",
-    "district": "Palma",
-    "date": "2025-02-01T00:00:00.000Z",
-    "n": 878,
-    "metric": "median_rpue",
-    "value": 133.333333333
-  },
-  {
-    "_id": "6b2602041143fdfa42020173",
-    "district": "Palma",
-    "date": "2025-03-01T00:00:00.000Z",
-    "n": 1008,
-    "metric": "trip_duration"
-  },
-  {
-    "_id": "6b2602041143fdfa42020174",
-    "district": "Palma",
-    "date": "2025-03-01T00:00:00.000Z",
-    "n": 1008,
-    "metric": "median_cpue",
-    "value": 1.574268091
-  },
-  {
-    "_id": "6b2602041143fdfa42020179",
-    "district": "Palma",
-    "date": "2025-04-01T00:00:00.000Z",
-    "n": 1268,
-    "metric": "median_cpue",
-    "value": 1.785714286
-  },
-  {
-    "_id": "6b2602041143fdfa4202017b",
-    "district": "Palma",
-    "date": "2025-04-01T00:00:00.000Z",
-    "n": 1268,
-    "metric": "median_price_kg",
-    "value": 85.714285714
-  },
-  {
-    "_id": "6b2602041143fdfa42020180",
-    "district": "Palma",
-    "date": "2025-05-01T00:00:00.000Z",
-    "n": 1782,
-    "metric": "median_price_kg",
-    "value": 90
-  },
-  {
-    "_id": "6b2602041143fdfa42020181",
-    "district": "Palma",
-    "date": "2025-06-01T00:00:00.000Z",
-    "n": 1418,
-    "metric": "n_fishers",
-    "value": 5.7348378
-  },
-  {
-    "_id": "6b2602041143fdfa42020182",
-    "district": "Palma",
-    "date": "2025-06-01T00:00:00.000Z",
-    "n": 1418,
-    "metric": "trip_duration"
-  },
-  {
-    "_id": "6b2602041143fdfa42020189",
-    "district": "Palma",
-    "date": "2025-07-01T00:00:00.000Z",
-    "n": 1184,
-    "metric": "median_rpue",
-    "value": 111.805555556
-  },
-  {
-    "_id": "6b2602041143fdfa4202018b",
-    "district": "Palma",
-    "date": "2025-08-01T00:00:00.000Z",
-    "n": 1657,
-    "metric": "n_fishers",
-    "value": 5.427278214
-  },
-  {
-    "_id": "6b2602041143fdfa4202018c",
-    "district": "Palma",
-    "date": "2025-08-01T00:00:00.000Z",
-    "n": 1657,
-    "metric": "trip_duration"
-  },
-  {
-    "_id": "6b2602041143fdfa4202018e",
-    "district": "Palma",
-    "date": "2025-08-01T00:00:00.000Z",
-    "n": 1657,
-    "metric": "median_rpue",
-    "value": 133.333333333
-  },
-  {
-    "_id": "6b2602041143fdfa4202019a",
-    "district": "Palma",
-    "date": "2025-11-01T00:00:00.000Z",
-    "n": 1529,
-    "metric": "n_fishers",
-    "value": 5.311314585
-  },
-  {
-    "_id": "6b2602041143fdfa4202019b",
-    "district": "Palma",
-    "date": "2025-11-01T00:00:00.000Z",
-    "n": 1529,
-    "metric": "trip_duration"
-  },
-  {
-    "_id": "6b2602041143fdfa4202019c",
-    "district": "Palma",
-    "date": "2025-11-01T00:00:00.000Z",
-    "n": 1529,
-    "metric": "median_cpue",
-    "value": 1.25
-  },
-  {
-    "_id": "6b2602041143fdfa4202019e",
-    "district": "Palma",
-    "date": "2025-11-01T00:00:00.000Z",
-    "n": 1529,
-    "metric": "median_price_kg",
-    "value": 100
-  },
-  {
-    "_id": "6b2602041143fdfa420201a0",
-    "district": "Palma",
-    "date": "2025-12-01T00:00:00.000Z",
-    "n": 1155,
-    "metric": "trip_duration"
-  },
-  {
-    "_id": "6b2602041143fdfa420201a4",
-    "district": "Palma",
-    "date": "2026-01-01T00:00:00.000Z",
-    "n": 36,
-    "metric": "n_fishers",
-    "value": 6.583333333
-  },
-  {
-    "_id": "6b2602041143fdfa420201a5",
-    "district": "Palma",
-    "date": "2026-01-01T00:00:00.000Z",
-    "n": 36,
-    "metric": "trip_duration",
-    "value": 2.972222222
-  },
-  {
-    "_id": "6b2602041143fdfa420201a9",
-    "district": "Palma",
-    "date": "2026-02-01T00:00:00.000Z",
-    "n": 44,
-    "metric": "n_fishers",
-    "value": 7.863636364
-  },
-  {
-    "_id": "6b2602041143fdfa420201aa",
-    "district": "Palma",
-    "date": "2026-02-01T00:00:00.000Z",
-    "n": 44,
-    "metric": "trip_duration",
-    "value": 3.113636364
-  },
-  {
-    "_id": "6b2602041143fdfa420201ab",
-    "district": "Palma",
-    "date": "2026-02-01T00:00:00.000Z",
-    "n": 44,
-    "metric": "median_cpue",
-    "value": 3.263555754
-  },
-  {
-    "_id": "6b2602041143fdfa420201ae",
-    "district": "Palma",
-    "date": "2026-03-01T00:00:00.000Z",
-    "n": 20,
-    "metric": "n_fishers",
-    "value": 6.65
-  },
-  {
-    "_id": "6b2602041143fdfa420201af",
-    "district": "Palma",
-    "date": "2026-03-01T00:00:00.000Z",
-    "n": 20,
-    "metric": "trip_duration",
-    "value": 4
-  },
-  {
-    "_id": "6b2602041143fdfa420201b1",
-    "district": "Palma",
-    "date": "2026-03-01T00:00:00.000Z",
-    "n": 20,
-    "metric": "median_rpue",
-    "value": 241.666666667
-  },
-  {
-    "_id": "6b2602041143fdfa420201b2",
-    "district": "Palma",
-    "date": "2026-03-01T00:00:00.000Z",
-    "n": 20,
-    "metric": "median_price_kg",
-    "value": 112
-  },
-  {
-    "_id": "6b2602041143fdfa420201b3",
-    "district": "Palma",
-    "date": "2026-04-01T00:00:00.000Z",
-    "n": 35,
-    "metric": "n_fishers",
-    "value": 8.428571429
-  },
-  {
-    "_id": "6b2602041143fdfa420201b5",
-    "district": "Palma",
-    "date": "2026-04-01T00:00:00.000Z",
-    "n": 35,
-    "metric": "median_cpue",
-    "value": 1.875
-  },
-  {
-    "_id": "6b2602041143fdfa420201b6",
-    "district": "Palma",
-    "date": "2026-04-01T00:00:00.000Z",
-    "n": 35,
-    "metric": "median_rpue",
-    "value": 200
-  },
-  {
-    "_id": "6b2602041143fdfa420201bb",
-    "district": "Palma",
-    "date": "2026-05-01T00:00:00.000Z",
-    "n": 13,
-    "metric": "median_rpue",
-    "value": 525
-  },
-  {
-    "_id": "6b2602041143fdfa420201c1",
-    "district": "Palma",
-    "date": "2026-07-01T00:00:00.000Z",
-    "n": 15,
-    "metric": "median_rpue",
-    "value": 220.833333333
-  },
-  {
-    "_id": "6b2602041143fdfa420201c5",
-    "district": "Palma",
-    "date": "2026-08-01T00:00:00.000Z",
-    "n": 13,
-    "metric": "median_cpue",
-    "value": 3.125
-  },
-  {
-    "_id": "6b2602041143fdfa420201c7",
-    "district": "Palma",
-    "date": "2026-08-01T00:00:00.000Z",
-    "n": 13,
-    "metric": "median_price_kg",
-    "value": 108
-  },
-  {
-    "_id": "6b2602041143fdfa4202012b",
+    "_id": "6b28a65b2c22ec01b105400b",
     "district": "Palma",
     "date": "2021-10-01T00:00:00.000Z",
     "n": 1,
@@ -4277,57 +3391,204 @@
     "value": 0.2
   },
   {
-    "_id": "6b2602041143fdfa4202012e",
+    "_id": "6b28a65b2c22ec01b105400c",
+    "district": "Palma",
+    "date": "2021-10-01T00:00:00.000Z",
+    "n": 1,
+    "metric": "median_rpue",
+    "value": 20
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105400d",
+    "district": "Palma",
+    "date": "2021-10-01T00:00:00.000Z",
+    "n": 1,
+    "metric": "median_price_kg",
+    "value": 100
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105400e",
     "district": "Palma",
     "date": "2021-11-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa42020132",
+    "_id": "6b28a65b2c22ec01b105400f",
+    "district": "Palma",
+    "date": "2021-12-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054010",
+    "district": "Palma",
+    "date": "2022-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054011",
+    "district": "Palma",
+    "date": "2022-02-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054012",
     "district": "Palma",
     "date": "2022-03-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa42020136",
+    "_id": "6b28a65b2c22ec01b1054013",
+    "district": "Palma",
+    "date": "2022-04-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054014",
+    "district": "Palma",
+    "date": "2022-05-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054015",
+    "district": "Palma",
+    "date": "2022-06-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054016",
     "district": "Palma",
     "date": "2022-07-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa42020139",
+    "_id": "6b28a65b2c22ec01b1054017",
+    "district": "Palma",
+    "date": "2022-08-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054018",
+    "district": "Palma",
+    "date": "2022-09-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054019",
     "district": "Palma",
     "date": "2022-10-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4202013a",
+    "_id": "6b28a65b2c22ec01b105401a",
     "district": "Palma",
     "date": "2022-11-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4202013e",
+    "_id": "6b28a65b2c22ec01b105401b",
+    "district": "Palma",
+    "date": "2022-12-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105401c",
+    "district": "Palma",
+    "date": "2023-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105401d",
+    "district": "Palma",
+    "date": "2023-02-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105401e",
     "district": "Palma",
     "date": "2023-03-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa42020143",
+    "_id": "6b28a65b2c22ec01b105401f",
+    "district": "Palma",
+    "date": "2023-04-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054020",
+    "district": "Palma",
+    "date": "2023-05-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054021",
+    "district": "Palma",
+    "date": "2023-06-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054022",
+    "district": "Palma",
+    "date": "2023-07-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054023",
     "district": "Palma",
     "date": "2023-08-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa42020145",
+    "_id": "6b28a65b2c22ec01b1054024",
+    "district": "Palma",
+    "date": "2023-09-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054025",
     "district": "Palma",
     "date": "2023-10-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4202014a",
+    "_id": "6b28a65b2c22ec01b1054026",
+    "district": "Palma",
+    "date": "2023-11-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054027",
+    "district": "Palma",
+    "date": "2023-12-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054028",
+    "district": "Palma",
+    "date": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054029",
+    "district": "Palma",
+    "date": "2024-02-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105402a",
     "district": "Palma",
     "date": "2024-03-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa4202014c",
+    "_id": "6b28a65b2c22ec01b105402b",
+    "district": "Palma",
+    "date": "2024-04-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105402c",
     "district": "Palma",
     "date": "2024-05-01T00:00:00.000Z"
   },
   {
-    "_id": "6b2602041143fdfa42020151",
+    "_id": "6b28a65b2c22ec01b105402d",
+    "district": "Palma",
+    "date": "2024-06-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105402e",
+    "district": "Palma",
+    "date": "2024-07-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105402f",
+    "district": "Palma",
+    "date": "2024-08-01T00:00:00.000Z",
+    "n": 2,
+    "metric": "n_fishers",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054030",
+    "district": "Palma",
+    "date": "2024-08-01T00:00:00.000Z",
+    "n": 2,
+    "metric": "trip_duration",
+    "value": 5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054031",
     "district": "Palma",
     "date": "2024-08-01T00:00:00.000Z",
     "n": 2,
@@ -4335,7 +3596,39 @@
     "value": 0.7
   },
   {
-    "_id": "6b2602041143fdfa42020156",
+    "_id": "6b28a65b2c22ec01b1054032",
+    "district": "Palma",
+    "date": "2024-08-01T00:00:00.000Z",
+    "n": 2,
+    "metric": "median_rpue",
+    "value": 8
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054033",
+    "district": "Palma",
+    "date": "2024-08-01T00:00:00.000Z",
+    "n": 2,
+    "metric": "median_price_kg",
+    "value": 12.5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054034",
+    "district": "Palma",
+    "date": "2024-09-01T00:00:00.000Z",
+    "n": 2,
+    "metric": "n_fishers",
+    "value": 6.5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054035",
+    "district": "Palma",
+    "date": "2024-09-01T00:00:00.000Z",
+    "n": 2,
+    "metric": "trip_duration",
+    "value": 4
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054036",
     "district": "Palma",
     "date": "2024-09-01T00:00:00.000Z",
     "n": 2,
@@ -4343,14 +3636,46 @@
     "value": 3.96879748
   },
   {
-    "_id": "6b2602041143fdfa4202015a",
+    "_id": "6b28a65b2c22ec01b1054037",
+    "district": "Palma",
+    "date": "2024-09-01T00:00:00.000Z",
+    "n": 2,
+    "metric": "median_rpue",
+    "value": 126.041666667
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054038",
+    "district": "Palma",
+    "date": "2024-09-01T00:00:00.000Z",
+    "n": 2,
+    "metric": "median_price_kg",
+    "value": 37.49325567
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054039",
+    "district": "Palma",
+    "date": "2024-10-01T00:00:00.000Z",
+    "n": 50,
+    "metric": "n_fishers",
+    "value": 5.8
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105403a",
     "district": "Palma",
     "date": "2024-10-01T00:00:00.000Z",
     "n": 50,
     "metric": "trip_duration"
   },
   {
-    "_id": "6b2602041143fdfa4202015c",
+    "_id": "6b28a65b2c22ec01b105403b",
+    "district": "Palma",
+    "date": "2024-10-01T00:00:00.000Z",
+    "n": 50,
+    "metric": "median_cpue",
+    "value": 1.109009957
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105403c",
     "district": "Palma",
     "date": "2024-10-01T00:00:00.000Z",
     "n": 50,
@@ -4358,14 +3683,93 @@
     "value": 140
   },
   {
-    "_id": "6b2602041143fdfa4202015f",
+    "_id": "6b28a65b2c22ec01b105403d",
+    "district": "Palma",
+    "date": "2024-10-01T00:00:00.000Z",
+    "n": 50,
+    "metric": "median_price_kg",
+    "value": 121.075523629
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105403e",
+    "district": "Palma",
+    "date": "2024-11-01T00:00:00.000Z",
+    "n": 21,
+    "metric": "n_fishers",
+    "value": 5.571428571
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105403f",
     "district": "Palma",
     "date": "2024-11-01T00:00:00.000Z",
     "n": 21,
     "metric": "trip_duration"
   },
   {
-    "_id": "6b2602041143fdfa42020168",
+    "_id": "6b28a65b2c22ec01b1054040",
+    "district": "Palma",
+    "date": "2024-11-01T00:00:00.000Z",
+    "n": 21,
+    "metric": "median_cpue",
+    "value": 2
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054041",
+    "district": "Palma",
+    "date": "2024-11-01T00:00:00.000Z",
+    "n": 21,
+    "metric": "median_rpue",
+    "value": 115
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054042",
+    "district": "Palma",
+    "date": "2024-11-01T00:00:00.000Z",
+    "n": 21,
+    "metric": "median_price_kg",
+    "value": 93.75
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054043",
+    "district": "Palma",
+    "date": "2024-12-01T00:00:00.000Z",
+    "n": 258,
+    "metric": "n_fishers",
+    "value": 4.127906977
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054044",
+    "district": "Palma",
+    "date": "2024-12-01T00:00:00.000Z",
+    "n": 258,
+    "metric": "trip_duration"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054045",
+    "district": "Palma",
+    "date": "2024-12-01T00:00:00.000Z",
+    "n": 258,
+    "metric": "median_cpue",
+    "value": 0.589663298
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054046",
+    "district": "Palma",
+    "date": "2024-12-01T00:00:00.000Z",
+    "n": 258,
+    "metric": "median_rpue",
+    "value": 135.5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054047",
+    "district": "Palma",
+    "date": "2024-12-01T00:00:00.000Z",
+    "n": 258,
+    "metric": "median_price_kg",
+    "value": 170.309943124
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054048",
     "district": "Palma",
     "date": "2025-01-01T00:00:00.000Z",
     "n": 385,
@@ -4373,21 +3777,77 @@
     "value": 3
   },
   {
-    "_id": "6b2602041143fdfa42020169",
+    "_id": "6b28a65b2c22ec01b1054049",
     "district": "Palma",
     "date": "2025-01-01T00:00:00.000Z",
     "n": 385,
     "metric": "trip_duration"
   },
   {
-    "_id": "6b2602041143fdfa4202016e",
+    "_id": "6b28a65b2c22ec01b105404a",
+    "district": "Palma",
+    "date": "2025-01-01T00:00:00.000Z",
+    "n": 385,
+    "metric": "median_cpue",
+    "value": 0.779452236
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105404b",
+    "district": "Palma",
+    "date": "2025-01-01T00:00:00.000Z",
+    "n": 385,
+    "metric": "median_rpue",
+    "value": 100
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105404c",
+    "district": "Palma",
+    "date": "2025-01-01T00:00:00.000Z",
+    "n": 385,
+    "metric": "median_price_kg",
+    "value": 86.833273773
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105404d",
+    "district": "Palma",
+    "date": "2025-02-01T00:00:00.000Z",
+    "n": 878,
+    "metric": "n_fishers",
+    "value": 4.284738041
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105404e",
     "district": "Palma",
     "date": "2025-02-01T00:00:00.000Z",
     "n": 878,
     "metric": "trip_duration"
   },
   {
-    "_id": "6b2602041143fdfa42020172",
+    "_id": "6b28a65b2c22ec01b105404f",
+    "district": "Palma",
+    "date": "2025-02-01T00:00:00.000Z",
+    "n": 878,
+    "metric": "median_cpue",
+    "value": 0.928791396
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054050",
+    "district": "Palma",
+    "date": "2025-02-01T00:00:00.000Z",
+    "n": 878,
+    "metric": "median_rpue",
+    "value": 133.333333333
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054051",
+    "district": "Palma",
+    "date": "2025-02-01T00:00:00.000Z",
+    "n": 878,
+    "metric": "median_price_kg",
+    "value": 116.489714558
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054052",
     "district": "Palma",
     "date": "2025-03-01T00:00:00.000Z",
     "n": 1008,
@@ -4395,7 +3855,38 @@
     "value": 4.601190476
   },
   {
-    "_id": "6b2602041143fdfa42020177",
+    "_id": "6b28a65b2c22ec01b1054053",
+    "district": "Palma",
+    "date": "2025-03-01T00:00:00.000Z",
+    "n": 1008,
+    "metric": "trip_duration"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054054",
+    "district": "Palma",
+    "date": "2025-03-01T00:00:00.000Z",
+    "n": 1008,
+    "metric": "median_cpue",
+    "value": 1.574268091
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054055",
+    "district": "Palma",
+    "date": "2025-03-01T00:00:00.000Z",
+    "n": 1008,
+    "metric": "median_rpue",
+    "value": 166.666666667
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054056",
+    "district": "Palma",
+    "date": "2025-03-01T00:00:00.000Z",
+    "n": 1008,
+    "metric": "median_price_kg",
+    "value": 93.095238095
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054057",
     "district": "Palma",
     "date": "2025-04-01T00:00:00.000Z",
     "n": 1268,
@@ -4403,7 +3894,92 @@
     "value": 5.583596215
   },
   {
-    "_id": "6b2602041143fdfa42020183",
+    "_id": "6b28a65b2c22ec01b1054058",
+    "district": "Palma",
+    "date": "2025-04-01T00:00:00.000Z",
+    "n": 1268,
+    "metric": "trip_duration"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054059",
+    "district": "Palma",
+    "date": "2025-04-01T00:00:00.000Z",
+    "n": 1268,
+    "metric": "median_cpue",
+    "value": 1.785714286
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105405a",
+    "district": "Palma",
+    "date": "2025-04-01T00:00:00.000Z",
+    "n": 1268,
+    "metric": "median_rpue",
+    "value": 190.909090909
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105405b",
+    "district": "Palma",
+    "date": "2025-04-01T00:00:00.000Z",
+    "n": 1268,
+    "metric": "median_price_kg",
+    "value": 85.714285714
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105405c",
+    "district": "Palma",
+    "date": "2025-05-01T00:00:00.000Z",
+    "n": 1782,
+    "metric": "n_fishers",
+    "value": 6.678451178
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105405d",
+    "district": "Palma",
+    "date": "2025-05-01T00:00:00.000Z",
+    "n": 1782,
+    "metric": "trip_duration"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105405e",
+    "district": "Palma",
+    "date": "2025-05-01T00:00:00.000Z",
+    "n": 1782,
+    "metric": "median_cpue",
+    "value": 1.5
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105405f",
+    "district": "Palma",
+    "date": "2025-05-01T00:00:00.000Z",
+    "n": 1782,
+    "metric": "median_rpue",
+    "value": 150
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054060",
+    "district": "Palma",
+    "date": "2025-05-01T00:00:00.000Z",
+    "n": 1782,
+    "metric": "median_price_kg",
+    "value": 90
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054061",
+    "district": "Palma",
+    "date": "2025-06-01T00:00:00.000Z",
+    "n": 1418,
+    "metric": "n_fishers",
+    "value": 5.7348378
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054062",
+    "district": "Palma",
+    "date": "2025-06-01T00:00:00.000Z",
+    "n": 1418,
+    "metric": "trip_duration"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054063",
     "district": "Palma",
     "date": "2025-06-01T00:00:00.000Z",
     "n": 1418,
@@ -4411,7 +3987,23 @@
     "value": 1.428571429
   },
   {
-    "_id": "6b2602041143fdfa42020186",
+    "_id": "6b28a65b2c22ec01b1054064",
+    "district": "Palma",
+    "date": "2025-06-01T00:00:00.000Z",
+    "n": 1418,
+    "metric": "median_rpue",
+    "value": 135
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054065",
+    "district": "Palma",
+    "date": "2025-06-01T00:00:00.000Z",
+    "n": 1418,
+    "metric": "median_price_kg",
+    "value": 92.678571429
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054066",
     "district": "Palma",
     "date": "2025-07-01T00:00:00.000Z",
     "n": 1184,
@@ -4419,7 +4011,30 @@
     "value": 5.955236486
   },
   {
-    "_id": "6b2602041143fdfa4202018a",
+    "_id": "6b28a65b2c22ec01b1054067",
+    "district": "Palma",
+    "date": "2025-07-01T00:00:00.000Z",
+    "n": 1184,
+    "metric": "trip_duration"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054068",
+    "district": "Palma",
+    "date": "2025-07-01T00:00:00.000Z",
+    "n": 1184,
+    "metric": "median_cpue",
+    "value": 1.25
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054069",
+    "district": "Palma",
+    "date": "2025-07-01T00:00:00.000Z",
+    "n": 1184,
+    "metric": "median_rpue",
+    "value": 111.805555556
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105406a",
     "district": "Palma",
     "date": "2025-07-01T00:00:00.000Z",
     "n": 1184,
@@ -4427,7 +4042,22 @@
     "value": 93.333333333
   },
   {
-    "_id": "6b2602041143fdfa4202018d",
+    "_id": "6b28a65b2c22ec01b105406b",
+    "district": "Palma",
+    "date": "2025-08-01T00:00:00.000Z",
+    "n": 1657,
+    "metric": "n_fishers",
+    "value": 5.427278214
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105406c",
+    "district": "Palma",
+    "date": "2025-08-01T00:00:00.000Z",
+    "n": 1657,
+    "metric": "trip_duration"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105406d",
     "district": "Palma",
     "date": "2025-08-01T00:00:00.000Z",
     "n": 1657,
@@ -4435,7 +4065,15 @@
     "value": 1.25
   },
   {
-    "_id": "6b2602041143fdfa4202018f",
+    "_id": "6b28a65b2c22ec01b105406e",
+    "district": "Palma",
+    "date": "2025-08-01T00:00:00.000Z",
+    "n": 1657,
+    "metric": "median_rpue",
+    "value": 133.333333333
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105406f",
     "district": "Palma",
     "date": "2025-08-01T00:00:00.000Z",
     "n": 1657,
@@ -4443,14 +4081,30 @@
     "value": 100
   },
   {
-    "_id": "6b2602041143fdfa42020191",
+    "_id": "6b28a65b2c22ec01b1054070",
+    "district": "Palma",
+    "date": "2025-09-01T00:00:00.000Z",
+    "n": 1242,
+    "metric": "n_fishers",
+    "value": 5.839774557
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054071",
     "district": "Palma",
     "date": "2025-09-01T00:00:00.000Z",
     "n": 1242,
     "metric": "trip_duration"
   },
   {
-    "_id": "6b2602041143fdfa42020193",
+    "_id": "6b28a65b2c22ec01b1054072",
+    "district": "Palma",
+    "date": "2025-09-01T00:00:00.000Z",
+    "n": 1242,
+    "metric": "median_cpue",
+    "value": 1
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054073",
     "district": "Palma",
     "date": "2025-09-01T00:00:00.000Z",
     "n": 1242,
@@ -4458,7 +4112,7 @@
     "value": 108.660714286
   },
   {
-    "_id": "6b2602041143fdfa42020194",
+    "_id": "6b28a65b2c22ec01b1054074",
     "district": "Palma",
     "date": "2025-09-01T00:00:00.000Z",
     "n": 1242,
@@ -4466,7 +4120,22 @@
     "value": 91.585581316
   },
   {
-    "_id": "6b2602041143fdfa42020197",
+    "_id": "6b28a65b2c22ec01b1054075",
+    "district": "Palma",
+    "date": "2025-10-01T00:00:00.000Z",
+    "n": 1343,
+    "metric": "n_fishers",
+    "value": 5.934475056
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054076",
+    "district": "Palma",
+    "date": "2025-10-01T00:00:00.000Z",
+    "n": 1343,
+    "metric": "trip_duration"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054077",
     "district": "Palma",
     "date": "2025-10-01T00:00:00.000Z",
     "n": 1343,
@@ -4474,7 +4143,62 @@
     "value": 1.071428571
   },
   {
-    "_id": "6b2602041143fdfa4202019f",
+    "_id": "6b28a65b2c22ec01b1054078",
+    "district": "Palma",
+    "date": "2025-10-01T00:00:00.000Z",
+    "n": 1343,
+    "metric": "median_rpue",
+    "value": 116.666666667
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054079",
+    "district": "Palma",
+    "date": "2025-10-01T00:00:00.000Z",
+    "n": 1343,
+    "metric": "median_price_kg",
+    "value": 96.25
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105407a",
+    "district": "Palma",
+    "date": "2025-11-01T00:00:00.000Z",
+    "n": 1529,
+    "metric": "n_fishers",
+    "value": 5.311314585
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105407b",
+    "district": "Palma",
+    "date": "2025-11-01T00:00:00.000Z",
+    "n": 1529,
+    "metric": "trip_duration"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105407c",
+    "district": "Palma",
+    "date": "2025-11-01T00:00:00.000Z",
+    "n": 1529,
+    "metric": "median_cpue",
+    "value": 1.25
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105407d",
+    "district": "Palma",
+    "date": "2025-11-01T00:00:00.000Z",
+    "n": 1529,
+    "metric": "median_rpue",
+    "value": 140
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105407e",
+    "district": "Palma",
+    "date": "2025-11-01T00:00:00.000Z",
+    "n": 1529,
+    "metric": "median_price_kg",
+    "value": 100
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105407f",
     "district": "Palma",
     "date": "2025-12-01T00:00:00.000Z",
     "n": 1155,
@@ -4482,7 +4206,62 @@
     "value": 5.453679654
   },
   {
-    "_id": "6b2602041143fdfa420201a7",
+    "_id": "6b28a65b2c22ec01b1054080",
+    "district": "Palma",
+    "date": "2025-12-01T00:00:00.000Z",
+    "n": 1155,
+    "metric": "trip_duration"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054081",
+    "district": "Palma",
+    "date": "2025-12-01T00:00:00.000Z",
+    "n": 1155,
+    "metric": "median_cpue",
+    "value": 1.287534548
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054082",
+    "district": "Palma",
+    "date": "2025-12-01T00:00:00.000Z",
+    "n": 1155,
+    "metric": "median_rpue",
+    "value": 140.833333333
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054083",
+    "district": "Palma",
+    "date": "2025-12-01T00:00:00.000Z",
+    "n": 1155,
+    "metric": "median_price_kg",
+    "value": 100
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054084",
+    "district": "Palma",
+    "date": "2026-01-01T00:00:00.000Z",
+    "n": 36,
+    "metric": "n_fishers",
+    "value": 6.583333333
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054085",
+    "district": "Palma",
+    "date": "2026-01-01T00:00:00.000Z",
+    "n": 36,
+    "metric": "trip_duration",
+    "value": 2.972222222
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054086",
+    "district": "Palma",
+    "date": "2026-01-01T00:00:00.000Z",
+    "n": 36,
+    "metric": "median_cpue",
+    "value": 2.091666667
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054087",
     "district": "Palma",
     "date": "2026-01-01T00:00:00.000Z",
     "n": 36,
@@ -4490,7 +4269,39 @@
     "value": 156.944444444
   },
   {
-    "_id": "6b2602041143fdfa420201ac",
+    "_id": "6b28a65b2c22ec01b1054088",
+    "district": "Palma",
+    "date": "2026-01-01T00:00:00.000Z",
+    "n": 36,
+    "metric": "median_price_kg",
+    "value": 86.86673405
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054089",
+    "district": "Palma",
+    "date": "2026-02-01T00:00:00.000Z",
+    "n": 44,
+    "metric": "n_fishers",
+    "value": 7.863636364
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105408a",
+    "district": "Palma",
+    "date": "2026-02-01T00:00:00.000Z",
+    "n": 44,
+    "metric": "trip_duration",
+    "value": 3.113636364
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105408b",
+    "district": "Palma",
+    "date": "2026-02-01T00:00:00.000Z",
+    "n": 44,
+    "metric": "median_cpue",
+    "value": 3.263555754
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105408c",
     "district": "Palma",
     "date": "2026-02-01T00:00:00.000Z",
     "n": 44,
@@ -4498,7 +4309,7 @@
     "value": 223.717948718
   },
   {
-    "_id": "6b2602041143fdfa420201ad",
+    "_id": "6b28a65b2c22ec01b105408d",
     "district": "Palma",
     "date": "2026-02-01T00:00:00.000Z",
     "n": 44,
@@ -4506,7 +4317,79 @@
     "value": 72
   },
   {
-    "_id": "6b2602041143fdfa420201b7",
+    "_id": "6b28a65b2c22ec01b105408e",
+    "district": "Palma",
+    "date": "2026-03-01T00:00:00.000Z",
+    "n": 20,
+    "metric": "n_fishers",
+    "value": 6.65
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105408f",
+    "district": "Palma",
+    "date": "2026-03-01T00:00:00.000Z",
+    "n": 20,
+    "metric": "trip_duration",
+    "value": 4
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054090",
+    "district": "Palma",
+    "date": "2026-03-01T00:00:00.000Z",
+    "n": 20,
+    "metric": "median_cpue",
+    "value": 2.083333333
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054091",
+    "district": "Palma",
+    "date": "2026-03-01T00:00:00.000Z",
+    "n": 20,
+    "metric": "median_rpue",
+    "value": 241.666666667
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054092",
+    "district": "Palma",
+    "date": "2026-03-01T00:00:00.000Z",
+    "n": 20,
+    "metric": "median_price_kg",
+    "value": 112
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054093",
+    "district": "Palma",
+    "date": "2026-04-01T00:00:00.000Z",
+    "n": 35,
+    "metric": "n_fishers",
+    "value": 8.428571429
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054094",
+    "district": "Palma",
+    "date": "2026-04-01T00:00:00.000Z",
+    "n": 35,
+    "metric": "trip_duration",
+    "value": 3.971428571
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054095",
+    "district": "Palma",
+    "date": "2026-04-01T00:00:00.000Z",
+    "n": 35,
+    "metric": "median_cpue",
+    "value": 1.875
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054096",
+    "district": "Palma",
+    "date": "2026-04-01T00:00:00.000Z",
+    "n": 35,
+    "metric": "median_rpue",
+    "value": 200
+  },
+  {
+    "_id": "6b28a65b2c22ec01b1054097",
     "district": "Palma",
     "date": "2026-04-01T00:00:00.000Z",
     "n": 35,
@@ -4514,7 +4397,7 @@
     "value": 104
   },
   {
-    "_id": "6b2602041143fdfa420201b8",
+    "_id": "6b28a65b2c22ec01b1054098",
     "district": "Palma",
     "date": "2026-05-01T00:00:00.000Z",
     "n": 13,
@@ -4522,7 +4405,15 @@
     "value": 4.153846154
   },
   {
-    "_id": "6b2602041143fdfa420201ba",
+    "_id": "6b28a65b2c22ec01b1054099",
+    "district": "Palma",
+    "date": "2026-05-01T00:00:00.000Z",
+    "n": 13,
+    "metric": "trip_duration",
+    "value": 3.846153846
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105409a",
     "district": "Palma",
     "date": "2026-05-01T00:00:00.000Z",
     "n": 13,
@@ -4530,7 +4421,15 @@
     "value": 2.44047619
   },
   {
-    "_id": "6b2602041143fdfa420201bc",
+    "_id": "6b28a65b2c22ec01b105409b",
+    "district": "Palma",
+    "date": "2026-05-01T00:00:00.000Z",
+    "n": 13,
+    "metric": "median_rpue",
+    "value": 525
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105409c",
     "district": "Palma",
     "date": "2026-05-01T00:00:00.000Z",
     "n": 13,
@@ -4538,7 +4437,28 @@
     "value": 209.5
   },
   {
-    "_id": "6b2602041143fdfa420201c0",
+    "_id": "6b28a65b2c22ec01b105409d",
+    "district": "Palma",
+    "date": "2026-06-01T00:00:00.000Z"
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105409e",
+    "district": "Palma",
+    "date": "2026-07-01T00:00:00.000Z",
+    "n": 15,
+    "metric": "n_fishers",
+    "value": 6.6
+  },
+  {
+    "_id": "6b28a65b2c22ec01b105409f",
+    "district": "Palma",
+    "date": "2026-07-01T00:00:00.000Z",
+    "n": 15,
+    "metric": "trip_duration",
+    "value": 3.933333333
+  },
+  {
+    "_id": "6b28a65b2c22ec01b10540a0",
     "district": "Palma",
     "date": "2026-07-01T00:00:00.000Z",
     "n": 15,
@@ -4546,7 +4466,15 @@
     "value": 1.785714286
   },
   {
-    "_id": "6b2602041143fdfa420201c2",
+    "_id": "6b28a65b2c22ec01b10540a1",
+    "district": "Palma",
+    "date": "2026-07-01T00:00:00.000Z",
+    "n": 15,
+    "metric": "median_rpue",
+    "value": 220.833333333
+  },
+  {
+    "_id": "6b28a65b2c22ec01b10540a2",
     "district": "Palma",
     "date": "2026-07-01T00:00:00.000Z",
     "n": 15,
@@ -4554,11 +4482,83 @@
     "value": 120
   },
   {
-    "_id": "6b2602041143fdfa420201c4",
+    "_id": "6b28a65b2c22ec01b10540a3",
+    "district": "Palma",
+    "date": "2026-08-01T00:00:00.000Z",
+    "n": 13,
+    "metric": "n_fishers",
+    "value": 5.538461538
+  },
+  {
+    "_id": "6b28a65b2c22ec01b10540a4",
     "district": "Palma",
     "date": "2026-08-01T00:00:00.000Z",
     "n": 13,
     "metric": "trip_duration",
     "value": 6.692307692
+  },
+  {
+    "_id": "6b28a65b2c22ec01b10540a5",
+    "district": "Palma",
+    "date": "2026-08-01T00:00:00.000Z",
+    "n": 13,
+    "metric": "median_cpue",
+    "value": 3.125
+  },
+  {
+    "_id": "6b28a65b2c22ec01b10540a6",
+    "district": "Palma",
+    "date": "2026-08-01T00:00:00.000Z",
+    "n": 13,
+    "metric": "median_rpue",
+    "value": 283.333333333
+  },
+  {
+    "_id": "6b28a65b2c22ec01b10540a7",
+    "district": "Palma",
+    "date": "2026-08-01T00:00:00.000Z",
+    "n": 13,
+    "metric": "median_price_kg",
+    "value": 108
+  },
+  {
+    "_id": "6b28a65b2c22ec01b10540a8",
+    "district": "Palma",
+    "date": "2026-09-01T00:00:00.000Z",
+    "n": 3,
+    "metric": "n_fishers",
+    "value": 8.666666667
+  },
+  {
+    "_id": "6b28a65b2c22ec01b10540a9",
+    "district": "Palma",
+    "date": "2026-09-01T00:00:00.000Z",
+    "n": 3,
+    "metric": "trip_duration",
+    "value": 4
+  },
+  {
+    "_id": "6b28a65b2c22ec01b10540aa",
+    "district": "Palma",
+    "date": "2026-09-01T00:00:00.000Z",
+    "n": 3,
+    "metric": "median_cpue",
+    "value": 1.785714286
+  },
+  {
+    "_id": "6b28a65b2c22ec01b10540ab",
+    "district": "Palma",
+    "date": "2026-09-01T00:00:00.000Z",
+    "n": 3,
+    "metric": "median_rpue",
+    "value": 232.142857143
+  },
+  {
+    "_id": "6b28a65b2c22ec01b10540ac",
+    "district": "Palma",
+    "date": "2026-09-01T00:00:00.000Z",
+    "n": 3,
+    "metric": "median_price_kg",
+    "value": 130
   }
 ]
